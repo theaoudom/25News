@@ -413,6 +413,100 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'pl-2026-27-chelsea-1-4-leeds',
+    slug: 'chelsea-1-4-leeds-okafor-double-ends-a-27-year-wait-at-stamford-bridge',
+    sources: [
+      {
+        publisher: 'ESPN',
+        title: "Chelsea 1-4 Leeds: Okafor brace powers Farke's side to win - as it happened",
+        url: 'https://www.espn.co.uk/football/story/_/id/50548968/chelsea-leeds-united-live-premier-league-updates',
+        note: 'Goals, Caicedo injury, first Leeds win at Stamford Bridge since December 1999',
+      },
+      {
+        publisher: 'TNT Sports',
+        title: 'Chelsea 1-4 Leeds United - Premier League result as visitors record first league win at Stamford Bridge this century',
+        url: 'https://www.tntsports.co.uk/football/premier-league/2026-2027/chelsea-leeds-united_mtc21883119/live-commentary.shtml',
+        note: 'Goal minutes, assists, substitutions',
+      },
+      {
+        publisher: 'NBC Sports',
+        title: "Chelsea 1-4 Leeds: Xabi Alonso's Blues 'in a fragile moment' as Leeds get 1st Stamford Bridge win since 1999",
+        url: 'https://www.nbcsports.com/soccer/live/chelsea-vs-leeds-live-updates-score-goals-highlights-stats-2026-november-21',
+        note: 'Penalty incident, Xabi Alonso reaction, other Saturday scores',
+      },
+      {
+        publisher: '101 Great Goals',
+        title: 'Chelsea 1-4 Leeds: Visitors end 27-year wait for Stamford Bridge win in style',
+        url: 'https://www.101greatgoals.com/football/premier-league/chelsea-leeds-result-report-goals/',
+        note: 'Match stats and league table after the game',
+      },
+    ],
+    title: 'Chelsea 1-4 Leeds: Okafor Double Ends a 27-Year Wait at Stamford Bridge',
+    category: 'football',
+    categoryLabel: 'Premier League',
+    authorId: 'elvis',
+    publishedAt: '2026-11-22T17:30:00Z',
+    tags: ['Football', 'Premier League', 'Chelsea', 'Leeds United', 'Noah Okafor', 'Xabi Alonso', 'Daniel Farke'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg/1280px-Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg',
+    imageAlt: 'The pitch and stands inside Stamford Bridge, home of Chelsea, during an earlier match',
+    imageCredit: 'Photo: Richard Humphrey / CC BY-SA 2.0 via Wikimedia Commons (geograph.org.uk)',
+    summary:
+      'Leeds won 4-1 at Chelsea for their first win at Stamford Bridge since 1999. Noah Okafor scored twice, Leeds moved up to sixth, and Xabi Alonso said his side are in a fragile moment.',
+    body: `
+      <p>Leeds United won 4-1 at Stamford Bridge on Saturday. It was their first win at Chelsea since December 1999, a wait of almost 27 years. Noah Okafor scored twice, and the win lifted Daniel Farke's team above Chelsea in the Premier League table.</p>
+
+      <h2>The Goals</h2>
+      <ul>
+        <li><strong>25' Emanuel Emegha (Chelsea), 1-0.</strong> Morgan Rogers set him up. It was Emegha's first Chelsea goal, on his first Premier League start for the club.</li>
+        <li><strong>28' Noah Okafor (Leeds), 1-1.</strong> Leeds hit back less than three minutes later with a low finish.</li>
+        <li><strong>53' Dominic Calvert-Lewin (Leeds), penalty, 1-2.</strong> VAR ruled that a shot hit Rogers' arm in the box after a long check. Calvert-Lewin scored from the spot.</li>
+        <li><strong>58' Noah Okafor (Leeds), 1-3.</strong> An Ethan Ampadu cross reached Okafor in the box and he scored his second.</li>
+        <li><strong>90+1' Brenden Aaronson (Leeds), 1-4.</strong> The substitute cut inside and finished from a narrow angle.</li>
+      </ul>
+      <p>The score was 1-1 at half-time.</p>
+
+      <h2>How Leeds Won It</h2>
+      <p>Chelsea had more of the ball, with 56% possession according to 101 Great Goals. Leeds made better chances. They had 20 shots to Chelsea's 14, and 8 on target to Chelsea's 3. The expected goals figure was 2.37 for Leeds and 0.6 for Chelsea. Chelsea also lost Moises Caicedo to injury after about 22 minutes, and Jordan Henderson came on.</p>
+      <p>The penalty was the turning point. It came early in the second half after a long VAR review, and NBC Sports called the decision controversial. Within five minutes Okafor had made it 3-1, and Chelsea did not recover.</p>
+
+      <h2>What It Means</h2>
+      <p>After Saturday's games, Leeds were sixth with 17 points from 11 matches. Chelsea dropped to eighth on 16 points, with five wins and five defeats.</p>
+      <p>Chelsea manager Xabi Alonso told reporters his side are "in a fragile moment" after a good start to the season, according to NBC Sports. For Leeds, it is a big step. Farke's team have lost only two of their first 11 games.</p>
+
+      <h2>Other Saturday Results</h2>
+      <p>These are the other Premier League scores from Saturday 21 November, as listed by NBC Sports and ESPN:</p>
+      <ul>
+        <li>Manchester City 1-1 Fulham</li>
+        <li>Bournemouth 2-0 Nottingham Forest</li>
+        <li>Aston Villa 0-0 Sunderland</li>
+        <li>Coventry City 3-2 Crystal Palace</li>
+        <li>Tottenham Hotspur 2-0 Ipswich Town</li>
+        <li>Newcastle United 2-2 Arsenal</li>
+      </ul>
+      <p>Arsenal stayed top with 28 points. Brighton and Manchester City were next on 22, before Sunday's games.</p>
+
+      <h2>Our Read</h2>
+      <p>This result says more about Leeds than about one bad day for Chelsea. Leeds were the better side on the numbers, not just on the scoreboard, and Okafor gave them a cutting edge. Chelsea now need a reaction. They have lost five of 11 league games, and Alonso's own words show he knows confidence is low.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>When did Leeds last win at Stamford Bridge before this?</h3>
+      <p>In December 1999.</p>
+      <h3>Who scored for Leeds against Chelsea?</h3>
+      <p>Noah Okafor (two), Dominic Calvert-Lewin (penalty) and Brenden Aaronson.</p>
+      <h3>Who manages Chelsea and Leeds?</h3>
+      <p>Xabi Alonso manages Chelsea. Daniel Farke manages Leeds.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Leeds won 4-1 at Chelsea, their first win there since 1999.</li>
+        <li>Okafor scored twice. Calvert-Lewin and Aaronson also scored.</li>
+        <li>Leeds rose to sixth. Chelsea fell to eighth.</li>
+        <li>Alonso said Chelsea are "in a fragile moment".</li>
+      </ul>
+      <p><em>Scores, stats, table positions and quotes are from the sources below. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
     id: 'f1-2026-las-vegas-result',
     slug: 'las-vegas-grand-prix-2026-result-verstappen-wins-a-wild-race-as-ferrari-collide-again',
     sources: [
