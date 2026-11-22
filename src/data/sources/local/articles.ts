@@ -413,6 +413,116 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'f1-2026-las-vegas-result',
+    slug: 'las-vegas-grand-prix-2026-result-verstappen-wins-a-wild-race-as-ferrari-collide-again',
+    sources: [
+      {
+        publisher: 'RaceFans',
+        title: '2026 Las Vegas Grand Prix race result and championship points',
+        url: 'https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-race-result-and-championship-points/',
+        note: 'Drivers and constructors standings after the race',
+      },
+      {
+        publisher: 'Sky Sports',
+        title: "Las Vegas GP: Max Verstappen wins wild race as Ferrari's Lewis Hamilton and Charles Leclerc collide again",
+        url: 'https://www.skysports.com/f1/news/13615083/las-vegas-gp-max-verstappen-wins-wild-race-as-ferraris-lewis-hamilton-and-charles-leclerc-collide-again',
+        note: 'Race events, lead changes, safety car, quotes from Verstappen and Fred Vasseur',
+      },
+      {
+        publisher: 'The Race',
+        title: 'F1 2026 Las Vegas Grand Prix race result with post-race penalties',
+        url: 'https://www.the-race.com/formula-1/f1-2026-las-vegas-grand-prix-race-result/',
+        note: 'Final classification with gaps and penalties',
+      },
+      {
+        publisher: 'GPFans',
+        title: 'F1 Las Vegas Grand Prix results changed as FIA announce post-race penalties',
+        url: 'https://www.gpfans.com/en/f1-news/1093250/f1-las-vegas-grand-prix-2026-results-final-classification-all-penalties-applied/?language=en&page=article&uid=1093250',
+        note: 'Leclerc and Hadjar penalties and their effect on the order',
+      },
+    ],
+    title: 'Las Vegas Grand Prix 2026 Result: Verstappen Wins a Wild Race as Ferrari Collide Again',
+    category: 'sports',
+    categoryLabel: 'Formula 1',
+    authorId: 'elvis',
+    publishedAt: '2026-11-22T16:45:00Z',
+    tags: ['Formula 1', 'Las Vegas Grand Prix', 'Max Verstappen', 'Lando Norris', 'Oscar Piastri', 'Ferrari', 'Red Bull', 'McLaren'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2024_Las_Vegas_Grand_Prix_at_the_Sphere_-_Saturday%2C_November_23%2C_Orbi.jpg/1280px-2024_Las_Vegas_Grand_Prix_at_the_Sphere_-_Saturday%2C_November_23%2C_Orbi.jpg',
+    imageAlt: 'The Sphere lit up beside turns seven and eight of the Las Vegas Strip Circuit during the 2024 Las Vegas Grand Prix',
+    imageCredit: 'Photo: Nascar9919 / CC BY 4.0 via Wikimedia Commons (taken at the 2024 race)',
+    summary:
+      'Max Verstappen won his third Las Vegas Grand Prix by 0.639 seconds from Lando Norris after a race full of lead changes. Leclerc was penalised for hitting Hamilton, and McLaren cut Red Bull’s lead for third to nine points.',
+    body: `
+      <p>Max Verstappen won the 2026 Las Vegas Grand Prix on Saturday night, his third win on the Strip. It was one of the closest races of the year. The top five finished within three seconds, and Verstappen crossed the line just 0.639 seconds ahead of Lando Norris. Oscar Piastri made it two McLarens on the podium.</p>
+      <p>"That was crazy. Really, really surreal and something I've never seen before in F1 myself," Verstappen said after the race, as quoted by Sky Sports.</p>
+
+      <h2>Top Ten</h2>
+      <p>This is the final order after the stewards' penalties:</p>
+      <ol>
+        <li>Max Verstappen (Red Bull)</li>
+        <li>Lando Norris (McLaren), +0.639s</li>
+        <li>Oscar Piastri (McLaren), +1.529s</li>
+        <li>Kimi Antonelli (Mercedes), +2.574s</li>
+        <li>Pierre Gasly (Alpine), +2.927s</li>
+        <li>Franco Colapinto (Alpine), +7.955s</li>
+        <li>Lewis Hamilton (Ferrari), +12.795s</li>
+        <li>Carlos Sainz (Williams), +12.938s</li>
+        <li>George Russell (Mercedes), +13.192s</li>
+        <li>Charles Leclerc (Ferrari), +17.554s, including a 10-second penalty</li>
+      </ol>
+      <p>Arvid Lindblad (Racing Bulls) and Sergio Perez (Cadillac) did not finish. Alex Albon (Williams) did not start.</p>
+
+      <h2>How the Race Went</h2>
+      <p>Verstappen kept the lead at the start, but he could not escape. The long straights made overtaking easy, and Sky Sports counted 34 changes of the lead in the 50 laps. George Russell was his main rival for most of the night. The Mercedes driver passed Verstappen again and again, but each time Verstappen came back at him.</p>
+      <p>On lap 19, Perez tried to pass Rafael Camara's Haas and the two collided. That brought out the safety car. Lindblad then spun and stopped on track, so the safety car stayed out longer. Racing started again at the end of lap 25.</p>
+      <p>Russell's last spell in front ended after lap 37, when Verstappen took the lead back. Then, on lap 48, Russell locked his brakes at Turn 5 while trying to pass his team-mate Antonelli, and hit the barrier. He fell to ninth. On the last lap, Antonelli lifted off the throttle and lost battery deployment, and both McLarens went past him. That is how Norris and Piastri got onto the podium.</p>
+
+      <h2>Ferrari's Bad Night</h2>
+      <p>Hamilton and Leclerc started ninth and tenth and touched at the start. With 12 laps to go they were fighting for sixth when Leclerc dived up the inside at Turn 7. The two Ferraris collided and Hamilton spun.</p>
+      <p>The stewards blamed Leclerc and gave him a 10-second penalty for causing a collision. He crossed the line seventh but dropped to tenth. Hamilton, who also had a 10-second penalty earlier for leaving the track while passing Norris, recovered to seventh.</p>
+      <p>Team principal Fred Vasseur did not hide his anger. "It's completely unacceptable today," he said, according to Sky Sports.</p>
+
+      <h2>Other Penalties</h2>
+      <p>Isack Hadjar, Verstappen's Red Bull team-mate, got a 10-second penalty for driving too slowly behind the safety car. It dropped him from 14th to 15th, behind Liam Lawson.</p>
+
+      <h2>The Championships</h2>
+      <p>Kimi Antonelli and Mercedes had already won both titles. The fights that remain are for the places behind them.</p>
+      <p>Drivers' standings after Las Vegas:</p>
+      <ol>
+        <li>Kimi Antonelli (Mercedes), 402</li>
+        <li>Max Verstappen (Red Bull), 304</li>
+        <li>Lewis Hamilton (Ferrari), 267</li>
+        <li>George Russell (Mercedes), 264</li>
+        <li>Lando Norris (McLaren), 264</li>
+        <li>Charles Leclerc (Ferrari), 250</li>
+      </ol>
+      <p>Verstappen is now 37 points clear of Hamilton in the fight for second. Before this race he led Russell by only 17.</p>
+      <p>Constructors' standings: Mercedes 666, Ferrari 517, Red Bull 440, McLaren 431. Red Bull's lead over McLaren for third was 17 points before Vegas. With Norris and Piastri both on the podium and Hadjar outside the points, it is now nine.</p>
+
+      <h2>Our Read</h2>
+      <p>This was Verstappen at his best. On a track where a lead is hard to keep, he kept answering every attack and was in front when it mattered. Second place in the championship now looks safe for him. The real fight left is McLaren against Red Bull for third, and with McLaren scoring with both cars and Red Bull mostly relying on Verstappen, nine points with two races left is a very open gap. For Ferrari, a second collision between its own drivers is the story that will follow them to Qatar.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Who won the 2026 Las Vegas Grand Prix?</h3>
+      <p>Max Verstappen of Red Bull, ahead of Lando Norris and Oscar Piastri of McLaren.</p>
+      <h3>Why was Charles Leclerc penalised?</h3>
+      <p>The stewards ruled he caused a collision with his team-mate Lewis Hamilton at Turn 7. He got 10 seconds and dropped from seventh to tenth.</p>
+      <h3>How many times has Verstappen won in Las Vegas?</h3>
+      <p>Three times: 2023, 2025 and 2026. George Russell won in 2024.</p>
+      <h3>What races are left in 2026?</h3>
+      <p>Qatar on 29 November and Abu Dhabi on 6 December.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Verstappen won by 0.639 seconds from Norris, with Piastri third.</li>
+        <li>Leclerc got a 10-second penalty for hitting Hamilton and fell to tenth.</li>
+        <li>Verstappen leads the fight for second by 37 points.</li>
+        <li>McLaren are now nine points behind Red Bull for third in the constructors' standings.</li>
+      </ul>
+      <p><em>Results, penalties, standings and quotes are from the sources below. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
     id: 'f1-2026-las-vegas-preview',
     slug: 'las-vegas-grand-prix-2026-preview-verstappen-chases-a-third-win-on-the-strip',
     sources: [
