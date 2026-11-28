@@ -413,6 +413,258 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'f1-2026-qatar-preview',
+    slug: 'qatar-grand-prix-2026-preview-mercedes-fly-in-practice-as-tyre-limits-force-two-stops',
+    sources: [
+      {
+        publisher: 'PlanetF1',
+        title: 'Qatar GP: FIA takes action after red flags as Antonelli tops FP2',
+        url: 'https://www.planetf1.com/news/2026-qatar-grand-prix-fp2-report',
+        note: 'FP2 report, red flags, session extension and team radio quotes',
+      },
+      {
+        publisher: 'PlanetF1',
+        title: 'F1 results: Qatar Grand Prix 2026 - FP2 (Lusail)',
+        url: 'https://www.planetf1.com/news/f1-results-qatar-grand-prix-2026-fp2-lusail',
+        note: 'FP2 times and gaps',
+      },
+      {
+        publisher: 'PlanetF1',
+        title: 'F1 takes unprecedented action',
+        url: 'https://www.planetf1.com/news/fia-qatar-grand-prix-2026-pirelli-tyres',
+        note: '27-lap stint limit, tyre compounds and minimum pressures',
+      },
+      {
+        publisher: 'Autosport',
+        title: 'What we learned from Friday practice at the 2026 F1 Qatar GP',
+        url: 'https://www.autosport.com/f1/news/what-we-learned-from-friday-practice-at-the-2026-f1-qatar-gp/10878447/',
+        note: 'Long-run pace, race distance and quotes from Norris, Verstappen and Leclerc',
+      },
+      {
+        publisher: 'Motorsport Week',
+        title: 'F1 2026 Qatar Grand Prix - FP1 Results',
+        url: 'https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp1-results/',
+        note: 'FP1 times',
+      },
+      {
+        publisher: 'RaceFans',
+        title: '2026 Las Vegas Grand Prix race result and championship points',
+        url: 'https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-race-result-and-championship-points/',
+        note: 'Championship standings before Qatar',
+      },
+    ],
+    title: 'Qatar Grand Prix 2026 Preview: Mercedes Fly in Practice as Tyre Limits Force Two Stops',
+    category: 'sports',
+    categoryLabel: 'Formula 1',
+    authorId: 'elvis',
+    publishedAt: '2026-11-28T16:00:00Z',
+    tags: ['Formula 1', 'Qatar Grand Prix', 'Kimi Antonelli', 'Max Verstappen', 'Lando Norris', 'Mercedes', 'Red Bull', 'McLaren', 'Pirelli'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/WTCC_2016%2C_Qatar.jpg/1280px-WTCC_2016%2C_Qatar.jpg',
+    imageAlt: 'Touring cars racing under floodlights at the Lusail International Circuit in Qatar',
+    imageCredit: 'Photo: Dmitry Racer / CC BY-SA 4.0 via Wikimedia Commons (taken at the 2016 WTCC race at Lusail)',
+    summary:
+      'Kimi Antonelli topped both Friday practice sessions in Qatar. A 27-lap limit on every set of tyres makes Sunday’s 57-lap race a two-stop race at least, and Red Bull and McLaren arrive nine points apart in the fight for third.',
+    body: `
+      <p>Formula 1's second-last race of 2026 is the Qatar Grand Prix at the Lusail International Circuit. Qualifying is on Saturday 28 November at 18:00 UTC (21:00 in Qatar), and the 57-lap race is on Sunday 29 November at 16:00 UTC. Both championships are already decided, but there is still a lot to race for, and Friday showed that the tyres could decide it.</p>
+
+      <h2>Mercedes on Top on Friday</h2>
+      <p>Champion Kimi Antonelli was fastest in both practice sessions, and George Russell was second both times. In FP1, Antonelli was half a second clear of Russell. Isack Hadjar's Red Bull was third, ahead of Lando Norris and Oscar Piastri.</p>
+      <p>The top ten in FP2:</p>
+      <ol>
+        <li>Kimi Antonelli (Mercedes), 1:23.077</li>
+        <li>George Russell (Mercedes), +0.127s</li>
+        <li>Lando Norris (McLaren), +0.445s</li>
+        <li>Oscar Piastri (McLaren), +0.472s</li>
+        <li>Max Verstappen (Red Bull), +0.499s</li>
+        <li>Isack Hadjar (Red Bull), +0.506s</li>
+        <li>Charles Leclerc (Ferrari), +1.022s</li>
+        <li>Lewis Hamilton (Ferrari), +1.139s</li>
+        <li>Liam Lawson (Racing Bulls), +1.348s</li>
+        <li>Arvid Lindblad (Racing Bulls), +1.470s</li>
+      </ol>
+      <p>Antonelli set his time on the medium tyre, not the soft. The gap may be even bigger than it looks. "Mercedes are just a different level comparing to everyone else," Norris said, according to Autosport. He put the gap at "about seven tenths a lap".</p>
+
+      <h2>Red Flags and a Longer Session</h2>
+      <p>FP2 was stopped twice. Drivers kept running wide through the gravel and dragging stones onto the track, and Pierre Gasly's Alpine got stuck in the gravel at Turn 14. The FIA added 13 minutes to the session to make up for the lost time. Late in the session Hamilton stopped on track. "I've lost the engine," he said on the radio, as reported by PlanetF1.</p>
+      <p>The stewards also looked at a moment on the main straight between Hamilton and Verstappen. It was noted for possible erratic driving, but they took no further action.</p>
+
+      <h2>The Tyre Rule That Shapes the Race</h2>
+      <p>Lusail is very hard on tyres. Pirelli, in agreement with the FIA, has set a maximum stint of 27 laps for each set of tyres. With 57 laps to run, nobody can finish the race with only one stop, so every driver must stop at least twice. Pirelli has brought its three hardest compounds, and the FIA has set the minimum front tyre pressure at 29 psi.</p>
+      <p>After Friday, Pirelli told Autosport that even 20 laps on one set "might be difficult" and that some teams might try three stops. A safety car at the wrong moment could ruin a team's plan, because drivers cannot stretch a set past 27 laps to save time.</p>
+
+      <h2>Red Bull vs McLaren for Third</h2>
+      <p>Red Bull lead McLaren by nine points in the constructors' championship, 440 to 431, after McLaren put both cars on the podium in Las Vegas. On one-lap pace on Friday, McLaren were just ahead. On the long runs, Autosport's data had Verstappen about 0.2 seconds a lap faster than Norris. McLaren also plan to use a newer floor from Saturday.</p>
+      <p>Verstappen was not happy with his car on Friday. "It's just a bit too disconnected at the moment, so we just need to try and bring the balance together," he said, according to Autosport.</p>
+
+      <h2>Ferrari Struggling</h2>
+      <p>Ferrari were about a second slower than Mercedes in FP2, and well behind the other top teams. "I really think there's an outlier that we need to find," Leclerc said, according to Autosport. After their collision in Las Vegas, both drivers need a clean weekend. Hamilton is third in the drivers' standings, but only three points ahead of Russell and Norris.</p>
+
+      <h2>The Standings</h2>
+      <p>Drivers' standings before Qatar:</p>
+      <ol>
+        <li>Kimi Antonelli (Mercedes), 402</li>
+        <li>Max Verstappen (Red Bull), 304</li>
+        <li>Lewis Hamilton (Ferrari), 267</li>
+        <li>George Russell (Mercedes), 264</li>
+        <li>Lando Norris (McLaren), 264</li>
+        <li>Charles Leclerc (Ferrari), 250</li>
+      </ol>
+      <p>Constructors: Mercedes 666, Ferrari 517, Red Bull 440, McLaren 431.</p>
+
+      <h2>Our Read</h2>
+      <p>On Friday's pace, Mercedes are the clear favourites for pole and the win. The race itself may be less simple. With a hard limit on every stint, the timing of stops and any safety car will matter more than usual, and that could give Red Bull or McLaren a chance. The most interesting fight is for third in the drivers' standings: Hamilton, Russell and Norris are within three points of each other, and Russell has the fastest car of the three. If Mercedes finish one-two, Russell could take third place before the final race in Abu Dhabi.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>When is the 2026 Qatar Grand Prix?</h3>
+      <p>Sunday 29 November 2026 at 16:00 UTC. Qualifying is on Saturday 28 November at 18:00 UTC.</p>
+      <h3>How many laps is the Qatar Grand Prix?</h3>
+      <p>57 laps of the Lusail International Circuit.</p>
+      <h3>Why must drivers stop twice in Qatar?</h3>
+      <p>Pirelli and the FIA have set a limit of 27 laps on each set of tyres. Two stints of 27 laps add up to only 54, so at least three stints, and two stops, are needed.</p>
+      <h3>Who was fastest in Qatar practice?</h3>
+      <p>Kimi Antonelli topped both FP1 and FP2, with team-mate George Russell second in each.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Antonelli led both Friday sessions, with Russell second.</li>
+        <li>A 27-lap tyre limit means at least two stops for every driver.</li>
+        <li>Red Bull lead McLaren by nine points for third in the constructors' standings.</li>
+        <li>Hamilton, Russell and Norris are covered by three points in the fight for third in the drivers' standings.</li>
+      </ul>
+      <p><em>Times, rules, standings and quotes are from the sources below. The "Our Read" section is analysis. Qualifying had not taken place when this was published.</em></p>
+    `,
+  },
+  {
+    id: 'ucl-2026-27-md5-results',
+    slug: 'champions-league-matchday-5-results-real-madrid-stay-perfect-liverpool-win-in-brugge-lille-stun-bayern',
+    sources: [
+      {
+        publisher: 'UEFA',
+        title: 'Champions League fixtures and results',
+        url: 'https://www.uefa.com/uefachampionsleague/fixtures-results/#/d/2026-11-25',
+        note: 'Official fixture list for Matchday 5',
+      },
+      {
+        publisher: 'WOL',
+        title: 'Champions League standings after matchday 5: Real Madrid lead PSG by two points; Barcelona and Liverpool climb',
+        url: 'https://www.wol.com/2026/11/26/champions-league-standings-after-matchday-5-real-madrid-lead-psg-by-two-points-barcelona-and-liverpool-climb/',
+        note: 'Results, Real Madrid scorers and the table',
+      },
+      {
+        publisher: 'NigFooty',
+        title: 'UEFA Champions League Matchday 5 Results and Updated League Phase Table',
+        url: 'https://www.nigfooty.com/2026/11/uefa-champions-league-matchday-5.html',
+        note: 'All 18 results and the full 36-team table',
+      },
+      {
+        publisher: 'Stadium Rant',
+        title: 'Champions League Matchday 5 Takeaways: Real Madrid Hit 15 Points As Como Rise And Bayern Stumble',
+        url: 'https://www.stadiumrant.com/champions-league-matchday-5-takeaways/',
+        note: 'All 18 results and match details',
+      },
+      {
+        publisher: 'Zamin.uz',
+        title: 'UCL Matchday 5: Bayern loses, PSG and MU draw, Liverpool secures a big win',
+        url: 'https://zamin.uz/en/sport/228076-ucl-matchday-5-bayern-loses-psg-and-mu-draw-liverpool-secures-a-big-win.html',
+        note: 'Goalscorers and minutes for the Wednesday games',
+      },
+    ],
+    title: 'Champions League Matchday 5 Results: Real Madrid Stay Perfect, Liverpool Win in Brugge, Lille Stun Bayern',
+    category: 'football',
+    categoryLabel: 'Champions League',
+    authorId: 'elvis',
+    publishedAt: '2026-11-28T15:45:00Z',
+    tags: ['Football', 'Champions League', 'Real Madrid', 'Liverpool', 'Bayern Munich', 'Paris Saint-Germain', 'Manchester United', 'Arsenal', 'Manchester City'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg',
+    imageAlt: 'The Santiago Bernabéu stadium in Madrid, home of Real Madrid',
+    imageCredit: 'Photo: Zoser / CC BY 4.0 via Wikimedia Commons',
+    summary:
+      'Real Madrid beat PSV 5–1 and are the only team with five wins. Liverpool won 3–0 at Club Brugge, Lille came from behind to beat Bayern, and PSG and Manchester United both drew 2–2. All 18 results and the new table.',
+    body: `
+      <p>Matchday 5 of the Champions League league phase was played on Tuesday 24 and Wednesday 25 November. Real Madrid are now the only team that has won every game. Paris Saint-Germain dropped their first points, Liverpool won the big game between two teams on 9 points, and Bayern Munich lost at Lille.</p>
+      <p>In our <a href="/article/champions-league-matchday-5-preview-brugge-vs-liverpool-city-vs-napoli-and-the-race-for-the-top-eight">preview</a>, nine teams were level on 9 points around the top-eight line. After this round, that group has split apart.</p>
+
+      <h2>All 18 Results</h2>
+      <h3>Tuesday 24 November</h3>
+      <ul>
+        <li>Bodø/Glimt 1–0 LASK</li>
+        <li>Galatasaray 1–0 Aston Villa</li>
+        <li>Arsenal 1–1 Borussia Dortmund</li>
+        <li>Como 1–0 AEK Athens</li>
+        <li>Feyenoord 0–1 Porto</li>
+        <li>Manchester City 2–2 Napoli</li>
+        <li>RB Leipzig 3–1 Lens</li>
+        <li>Real Madrid 5–1 PSV Eindhoven</li>
+        <li>Slovan Bratislava 0–2 Real Betis</li>
+      </ul>
+      <h3>Wednesday 25 November</h3>
+      <ul>
+        <li>Sabah 1–4 Barcelona</li>
+        <li>Slavia Prague 0–1 Villarreal</li>
+        <li>Atlético Madrid 2–0 Viking</li>
+        <li>Club Brugge 0–3 Liverpool</li>
+        <li>Inter 2–0 Stuttgart</li>
+        <li>Shakhtar Donetsk 0–1 Fenerbahçe</li>
+        <li>Lille 2–1 Bayern Munich</li>
+        <li>Paris Saint-Germain 2–2 Roma</li>
+        <li>Sporting CP 2–2 Manchester United</li>
+      </ul>
+
+      <h2>The Big Stories</h2>
+      <h3>Real Madrid 5–1 PSV</h3>
+      <p>PSV scored first in Madrid, but Real Madrid answered with five goals. Federico Valverde, Jude Bellingham and Vinícius Júnior scored once each, and Kylian Mbappé scored twice. Madrid now have 15 points from 15.</p>
+      <h3>Club Brugge 0–3 Liverpool</h3>
+      <p>This was the only game between two teams level on 9 points, and Liverpool won it easily. Alexander Isak scored in the 12th minute. Florian Wirtz added a second in the 79th minute, and Isak scored again three minutes later. Liverpool move up to fifth. Brugge drop to 13th.</p>
+      <h3>Paris Saint-Germain 2–2 Roma</h3>
+      <p>PSG had won all four games before this one. Mario Hermoso gave Roma the lead after five minutes. Illia Zabarnyi and Ousmane Dembélé, from a penalty, turned it around for PSG, but Donyell Malen scored a penalty in the 78th minute to earn Roma a draw. PSG are second, two points behind Madrid.</p>
+      <h3>Lille 2–1 Bayern Munich</h3>
+      <p>Lille had only one point before this game. Dayot Upamecano put Bayern ahead after 15 minutes, but Lille scored twice in three minutes in the second half: first Ayase Ueda, then an own goal by Aleksandar Pavlović. Bayern stay on 8 points and are 15th, outside the top eight.</p>
+      <h3>Sporting CP 2–2 Manchester United</h3>
+      <p>Bruno Fernandes scored twice for United early in the second half, one from a penalty, to cancel out Sporting's first-half penalty. Sporting equalised with ten minutes left. United move to 7 points but are still 19th.</p>
+      <h3>Draws for Arsenal and Manchester City</h3>
+      <p>Arsenal stay unbeaten after a 1–1 draw with Dortmund, but they slip from third to seventh. Manchester City were held 2–2 at home by Napoli, who started the night with only 3 points. City are eighth, the last place that goes straight to the round of 16.</p>
+
+      <h2>The Table After Matchday 5</h2>
+      <ol>
+        <li>Real Madrid, 15</li>
+        <li>Paris Saint-Germain, 13</li>
+        <li>Como, 12</li>
+        <li>Barcelona, 12</li>
+        <li>Liverpool, 12</li>
+        <li>Real Betis, 12</li>
+        <li>Arsenal, 11</li>
+        <li>Manchester City, 10</li>
+        <li>Sporting CP, 10</li>
+        <li>Borussia Dortmund, 10</li>
+        <li>Aston Villa, 9</li>
+        <li>Inter, 9</li>
+      </ol>
+      <p>Club Brugge (13th) and Galatasaray (14th) also have 9 points. Bayern Munich are 15th with 8, Manchester United 19th with 7, and Napoli 28th with 4.</p>
+
+      <h2>Our Read</h2>
+      <p>Three games are left, and the top eight now has a clear shape. Real Madrid and PSG are almost certain to go straight through. Behind them, four teams on 12 points have a small gap to the chasing group. The line at eighth place is very tight, though. Manchester City, Sporting and Dortmund are all on 10 points, with four more teams on 9 and Bayern on 8. Bayern's loss in Lille is the result that stands out. A club used to topping its group now has work to do just to avoid the play-offs. Napoli are in real danger: four points from five games puts them below the top 24, which means they would be knocked out completely.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Who is top of the Champions League table?</h3>
+      <p>Real Madrid, with 15 points from five wins. PSG are second with 13.</p>
+      <h3>Did Liverpool beat Club Brugge?</h3>
+      <p>Yes, 3–0 in Belgium. Alexander Isak scored twice and Florian Wirtz once.</p>
+      <h3>Who beat Bayern Munich?</h3>
+      <p>Lille won 2–1 after Bayern had taken the lead.</p>
+      <h3>When is Matchday 6?</h3>
+      <p>Tuesday 8 and Wednesday 9 December 2026. The league phase ends on 27 January 2027.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Real Madrid beat PSV 5–1 and are the only team with five wins.</li>
+        <li>Liverpool won 3–0 at Club Brugge and moved up to fifth.</li>
+        <li>Lille beat Bayern 2–1; Bayern are 15th.</li>
+        <li>PSG, Manchester City and Manchester United all drew 2–2.</li>
+      </ul>
+      <p><em>Results, scorers and the table are from the sources below, which agree on every score. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
     id: 'pl-2026-27-chelsea-1-4-leeds',
     slug: 'chelsea-1-4-leeds-okafor-double-ends-a-27-year-wait-at-stamford-bridge',
     sources: [
