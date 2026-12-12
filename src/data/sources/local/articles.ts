@@ -413,6 +413,463 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'f1-2026-abu-dhabi-result',
+    slug: 'abu-dhabi-grand-prix-2026-result-verstappen-wins-the-finale-as-norris-penalty-hands-red-bull-third',
+    sources: [
+      {
+        publisher: 'Formula 1',
+        title: 'Verstappen storms to sensational victory over Piastri in Abu Dhabi thriller',
+        url: 'https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW',
+        note: 'Race report, pit stops, team radio and Verstappen quotes',
+      },
+      {
+        publisher: 'Sky Sports',
+        title: 'Abu Dhabi GP: Max Verstappen wins thrilling 2026 Formula 1 season-finale from Oscar Piastri and Kimi Antonelli',
+        url: 'https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli',
+        note: 'Full classification, overtakes and the Norris penalty',
+      },
+      {
+        publisher: 'Wikipedia',
+        title: '2026 Abu Dhabi Grand Prix',
+        url: 'https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix',
+        note: 'Qualifying, final standings and McLaren’s petition for review',
+      },
+      {
+        publisher: 'RaceFans',
+        title: '2026 Abu Dhabi Grand Prix race result and final championship points',
+        url: 'https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/',
+        note: 'Final championship points',
+      },
+    ],
+    title: 'Abu Dhabi Grand Prix 2026 Result: Verstappen Wins the Finale as a Norris Penalty Hands Red Bull Third',
+    category: 'sports',
+    categoryLabel: 'Formula 1',
+    authorId: 'elvis',
+    publishedAt: '2026-12-12T07:00:00Z',
+    tags: ['Formula 1', 'Abu Dhabi Grand Prix', 'Max Verstappen', 'Oscar Piastri', 'Kimi Antonelli', 'Lando Norris', 'Isack Hadjar', 'Red Bull', 'McLaren', 'Mercedes'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Yas_Marina_Circuit%2C_Abu_Dhabi.jpg/1280px-Yas_Marina_Circuit%2C_Abu_Dhabi.jpg',
+    imageAlt: 'The Yas Marina Circuit in Abu Dhabi, venue of the Formula 1 season finale',
+    imageCredit: 'Photo: Abdul Awaes / CC BY 2.0 via Wikimedia Commons',
+    summary:
+      'Max Verstappen passed Oscar Piastri on the second-last lap to win the 2026 season finale. A five-second penalty for Lando Norris after the race dropped McLaren one point behind Red Bull in the fight for third in the constructors’ championship.',
+    body: `
+      <p>The 2026 Formula 1 season ended at the Yas Marina Circuit on Sunday 6 December with a close fight for the win. Max Verstappen won after passing Oscar Piastri on lap 57 of 58. Champion Kimi Antonelli was third. Three hours after the flag, a penalty for Lando Norris settled the last open fight of the season: Red Bull, not McLaren, finished third in the constructors' championship.</p>
+      <p>Both titles were already decided before this race. Antonelli won the drivers' championship in Mexico City and Mercedes won the constructors' title in São Paulo.</p>
+
+      <h2>Hadjar's First Pole</h2>
+      <p>Isack Hadjar took the first pole position of his career on Saturday, with a lap of 1:23.956 in his Red Bull. Antonelli was second, just over a tenth slower. George Russell was third, only 0.004 seconds ahead of Verstappen. Piastri started fifth, Lewis Hamilton sixth and Norris seventh.</p>
+      <p>Hadjar's lead did not last long. Antonelli led into Turn 1, and Verstappen passed Russell at Turn 1 and Hadjar at Turn 12 to run second by the end of the first lap. Hadjar's car was damaged early in the race and he finished eighth.</p>
+
+      <h2>How the Race Was Won</h2>
+      <p>On the first lap Pierre Gasly hit Arvid Lindblad, who retired. A virtual safety car followed, and Gasly was given a five-second penalty.</p>
+      <p>Verstappen made his first stop on lap 15 and switched to the medium tyre. That stint was the hardest part of his day. Antonelli passed him around the outside of Turn 9 on lap 29, and Verstappen said afterwards that it "did look like we were out" in the middle of the race.</p>
+      <p>McLaren chose to stop only once. Norris pitted on lap 32 after a big lock-up, and Piastri stayed out until lap 35. Verstappen made his second stop on the same lap as Piastri and went onto new soft tyres. That gave him the pace to attack at the end. McLaren also swapped their cars back so that Piastri led Norris, after Piastri said on the radio that he was "getting held up".</p>
+      <p>Verstappen passed Norris for second at Turn 9 on lap 53. With three laps left he braked too late at Turn 12 when trying to pass Piastri, and lost his chance for a moment. On the second-last lap he tried again at Turn 9, braked very late on the inside and took the lead. He won by 1.672 seconds.</p>
+
+      <h2>Final Classification (Top Ten)</h2>
+      <ol>
+        <li>Max Verstappen (Red Bull), 1:27:36.635</li>
+        <li>Oscar Piastri (McLaren), +1.672s</li>
+        <li>Kimi Antonelli (Mercedes), +2.315s</li>
+        <li>George Russell (Mercedes), +9.533s</li>
+        <li>Lando Norris (McLaren), +13.790s, including a five-second penalty</li>
+        <li>Lewis Hamilton (Ferrari), +15.802s</li>
+        <li>Charles Leclerc (Ferrari), +17.050s</li>
+        <li>Isack Hadjar (Red Bull), +23.772s</li>
+        <li>Pierre Gasly (Alpine), +1:14.443</li>
+        <li>Oliver Bearman (Haas), +1:23.174</li>
+      </ol>
+      <p>Liam Lawson crossed the line tenth but dropped to 13th because of a five-second penalty. Gabriel Bortoleto, Valtteri Bottas and Lindblad did not finish. Verstappen also set the fastest lap, a 1:27.335 on lap 36.</p>
+
+      <h2>The Norris Penalty</h2>
+      <p>On the second-last lap Norris went off the track at Turn 6 while fighting Russell and stayed ahead. "That's a lasting advantage, he just drove off the track. He needs to give the place now," Russell said on the radio, according to Formula 1's report. The stewards agreed and gave Norris a five-second penalty for gaining a lasting advantage. It dropped him from fourth to fifth and moved Russell up to fourth.</p>
+      <p>Those two lost points decided third place in the constructors' championship. Red Bull finished on 485 points and McLaren on 484. On 8 December, McLaren lodged a petition for a right of review of the penalty. The stewards must first decide whether there is a significant new element before they look at the case again. When this article was published, we could not find a decision.</p>
+
+      <h2>A Win for His Family, and a Goodbye</h2>
+      <p>It was Verstappen's fifth win of 2026 and a record sixth win at the Abu Dhabi Grand Prix. He dedicated it to a family member who died earlier in the week. "I promised my family, my aunt, my cousins, I was going to win for him and I did that today," he said, according to Formula 1. It was also his last race with race engineer Gianpiero Lambiase. "I know it's my final race with GP," he said. His verdict on the day: "Crazy, crazy race."</p>
+
+      <h2>Final Championship Standings</h2>
+      <p>Drivers:</p>
+      <ol>
+        <li>Kimi Antonelli (Mercedes), 442</li>
+        <li>Max Verstappen (Red Bull), 341</li>
+        <li>George Russell (Mercedes), 294</li>
+        <li>Lando Norris (McLaren), 284</li>
+        <li>Lewis Hamilton (Ferrari), 283</li>
+      </ol>
+      <p>Constructors: Mercedes 736, Ferrari 545, Red Bull 485, McLaren 484.</p>
+      <p>Russell kept the third place he took in Qatar. Norris passed Hamilton for fourth by one point.</p>
+
+      <h2>Our Read</h2>
+      <p>Mercedes were the best team of 2026 by a long way: 191 points clear in the constructors' championship, with Antonelli 101 points clear in the drivers'. Even so, the season ended with a reminder of how strong Verstappen still is in a close race. He was on the wrong tyre in the middle stint, looked out of contention, and still won with two late moves at the same corner. For McLaren, losing third by one point after a penalty on the second-last lap is a painful way to end the year. The result of their petition is the last thing still open from 2026.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Who won the 2026 Abu Dhabi Grand Prix?</h3>
+      <p>Max Verstappen (Red Bull), ahead of Oscar Piastri (McLaren) and Kimi Antonelli (Mercedes).</p>
+      <h3>Why was Lando Norris penalised in Abu Dhabi?</h3>
+      <p>He left the track at Turn 6 while fighting George Russell on the second-last lap, and the stewards ruled that he gained a lasting advantage. He was given five seconds, which dropped him from fourth to fifth.</p>
+      <h3>Who finished third in the 2026 constructors' championship?</h3>
+      <p>Red Bull, with 485 points, one ahead of McLaren. McLaren have asked for a review of the Norris penalty.</p>
+      <h3>Who won the 2026 Formula 1 world championship?</h3>
+      <p>Kimi Antonelli of Mercedes, with 442 points. He clinched the title at the Mexico City Grand Prix.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Verstappen passed Piastri on lap 57 of 58 to win the season finale.</li>
+        <li>Hadjar took his first career pole but finished eighth after early damage.</li>
+        <li>A five-second penalty for Norris gave Red Bull third in the constructors' championship by one point.</li>
+        <li>Antonelli finished the season on 442 points, 101 ahead of Verstappen.</li>
+      </ul>
+      <p><em>Results, times, penalties and quotes are from the sources below. Sources differ on a few lap numbers for the pit stops, and we have used the laps given by Formula 1 and Sky Sports. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
+    id: 'f1-2026-qatar-result',
+    slug: 'qatar-grand-prix-2026-result-antonelli-leads-a-mercedes-one-two-as-russell-takes-third-in-the-standings',
+    sources: [
+      {
+        publisher: 'Formula 1',
+        title: 'Formula 1 Qatar Airways Qatar Grand Prix 2026 - Race Result',
+        url: 'https://www.formula1.com/en/results/2026/races/1301/qatar/race-result',
+        note: 'Official race classification',
+      },
+      {
+        publisher: 'Wikipedia',
+        title: '2026 Qatar Grand Prix',
+        url: 'https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix',
+        note: 'Qualifying times, Russell’s floor damage and pit stops',
+      },
+      {
+        publisher: 'Yahoo Sports',
+        title: 'F1 Standings and Results after the 2026 Qatar Grand Prix',
+        url: 'https://sports.yahoo.com/f1/articles/f1-standings-results-2026-qatar-181540785.html',
+        note: 'Championship standings after the race',
+      },
+      {
+        publisher: 'RaceFans',
+        title: '2026 Qatar Grand Prix race result and championship points',
+        url: 'https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/',
+        note: 'Championship points',
+      },
+    ],
+    title: 'Qatar Grand Prix 2026 Result: Antonelli Leads a Mercedes One-Two as Russell Takes Third in the Standings',
+    category: 'sports',
+    categoryLabel: 'Formula 1',
+    authorId: 'elvis',
+    publishedAt: '2026-12-12T06:30:00Z',
+    tags: ['Formula 1', 'Qatar Grand Prix', 'Kimi Antonelli', 'George Russell', 'Oscar Piastri', 'Max Verstappen', 'Mercedes', 'Red Bull', 'McLaren'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/2026_Chinese_GP_-_Mercedes_-_Kimi_Antonelli_-_Qualifying.jpg/1280px-2026_Chinese_GP_-_Mercedes_-_Kimi_Antonelli_-_Qualifying.jpg',
+    imageAlt: 'Kimi Antonelli driving his Mercedes during qualifying at the 2026 Chinese Grand Prix',
+    imageCredit: 'Photo: Liauzh / CC BY 4.0 via Wikimedia Commons (taken at the 2026 Chinese Grand Prix)',
+    summary:
+      'Kimi Antonelli won the Qatar Grand Prix by 31 seconds after pole-sitter George Russell damaged his floor on lap 2. Russell still finished second and moved up to third in the drivers’ standings, while Red Bull and McLaren left Lusail level on points.',
+    body: `
+      <p>Kimi Antonelli won the Qatar Grand Prix at the Lusail International Circuit on Sunday 29 November. George Russell was second, giving Mercedes their fourth one-two finish of the season. Oscar Piastri was third for McLaren. Antonelli won by 31.476 seconds and also set the fastest lap of the race.</p>
+      <p>In our <a href="/article/qatar-grand-prix-2026-preview-mercedes-fly-in-practice-as-tyre-limits-force-two-stops">preview</a>, Mercedes were the clear favourites after Friday practice, and a 27-lap limit on every set of tyres meant every driver had to stop at least twice. Both of those things shaped the race.</p>
+
+      <h2>Russell on Pole</h2>
+      <p>Russell took pole with a lap of 1:21.695. Antonelli was second, 0.128 seconds slower. The McLarens filled the second row, Lando Norris ahead of Piastri, and the Red Bulls were on the third row, with Isack Hadjar ahead of Max Verstappen. Charles Leclerc qualified seventh and Lewis Hamilton ninth.</p>
+
+      <h2>Debris Costs Russell the Win</h2>
+      <p>Russell led at the start, but on lap 2 he ran over debris and damaged the floor of his car. He kept going, but his second pit stop was long because the team tried to clear the debris from the car. Antonelli took the lead and pulled away. By the finish he was more than half a minute ahead.</p>
+      <p>Behind them, the fight for third was close. Piastri finished 1.2 seconds ahead of Verstappen. Norris made his second stop late, on lap 38, came out fifth and could not find a way past Verstappen.</p>
+
+      <h2>Race Result (Top Ten)</h2>
+      <ol>
+        <li>Kimi Antonelli (Mercedes), 1:23:58.209</li>
+        <li>George Russell (Mercedes), +31.476s</li>
+        <li>Oscar Piastri (McLaren), +33.017s</li>
+        <li>Max Verstappen (Red Bull), +34.254s</li>
+        <li>Lando Norris (McLaren), +39.131s</li>
+        <li>Lewis Hamilton (Ferrari), +57.518s</li>
+        <li>Charles Leclerc (Ferrari), +58.001s</li>
+        <li>Isack Hadjar (Red Bull), +59.323s</li>
+        <li>Liam Lawson (Racing Bulls), +1 lap</li>
+        <li>Gabriel Bortoleto (Audi), +1 lap</li>
+      </ol>
+
+      <h2>What It Means for the Standings</h2>
+      <p>Verstappen's fourth place made sure of second place in the drivers' championship. More interesting was the fight for third. Before the race, Hamilton led Russell and Norris by three points. Russell's 18 points for second lifted him seven points clear.</p>
+      <p>Drivers' standings after Qatar:</p>
+      <ol>
+        <li>Kimi Antonelli (Mercedes), 427</li>
+        <li>Max Verstappen (Red Bull), 316</li>
+        <li>George Russell (Mercedes), 282</li>
+        <li>Lewis Hamilton (Ferrari), 275</li>
+        <li>Lando Norris (McLaren), 274</li>
+      </ol>
+      <p>Constructors: Mercedes 709, Ferrari 531, Red Bull 456, McLaren 456. McLaren scored 25 points to Red Bull's 16, so the nine-point gap between them disappeared. Third place in the constructors' championship went to the final race in Abu Dhabi.</p>
+
+      <h2>Our Read</h2>
+      <p>Mercedes' pace advantage from Friday was real. Even with a damaged car, Russell finished well clear of everyone except his team-mate. The 27-lap tyre limit did not cause the chaos some expected, but the timing of stops still mattered: Norris's late stop left him stuck behind Verstappen, and that cost McLaren the chance to go to Abu Dhabi ahead of Red Bull.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Who won the 2026 Qatar Grand Prix?</h3>
+      <p>Kimi Antonelli (Mercedes), ahead of George Russell (Mercedes) and Oscar Piastri (McLaren).</p>
+      <h3>Who was on pole in Qatar?</h3>
+      <p>George Russell, with a lap of 1:21.695.</p>
+      <h3>Why did Russell not win from pole?</h3>
+      <p>He damaged the floor of his car on debris on lap 2, and his second pit stop was slow because the team tried to remove the debris.</p>
+      <h3>What were the constructors' standings after Qatar?</h3>
+      <p>Mercedes 709, Ferrari 531, and Red Bull and McLaren level on 456.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Antonelli won by 31.476 seconds for Mercedes' fourth one-two of 2026.</li>
+        <li>Russell finished second despite floor damage and moved up to third in the drivers' standings.</li>
+        <li>Verstappen's fourth place made sure of second in the championship.</li>
+        <li>Red Bull and McLaren went to the final race level on 456 points.</li>
+      </ul>
+      <p><em>Results, times and standings are from the sources below. We published this report after the Abu Dhabi finale. You can read how the season ended in our <a href="/article/abu-dhabi-grand-prix-2026-result-verstappen-wins-the-finale-as-norris-penalty-hands-red-bull-third">Abu Dhabi report</a>. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
+    id: 'ucl-2026-27-md6-results',
+    slug: 'champions-league-matchday-6-results-real-madrid-win-at-arsenal-slavia-score-five-in-munich-porto-beat-liverpool',
+    sources: [
+      {
+        publisher: 'OneFootball',
+        title: 'How the Champions League table looks after matchday 6',
+        url: 'https://onefootball.com/en/news/how-the-champions-league-table-looks-after-matchday-6-43931597',
+        note: 'All 18 results and the full 36-team table',
+      },
+      {
+        publisher: 'PSG Talk (Paris Fans)',
+        title: 'Champions League - Matchday 6 results and standings',
+        url: 'https://en.parisfans.fr/champions-league-matchday-6-results-and-standings-2.html',
+        note: 'All 18 results with home and away teams',
+      },
+      {
+        publisher: 'Zamin.uz',
+        title: '“Napoli” win, “PSG” drop points: Matchday 6 results in the Champions League',
+        url: 'https://zamin.uz/en/sport/229288-napoli-win-psg-drop-points-matchday-6-results-in-the-champions-league.html',
+        note: 'Goalscorers for the Tuesday games',
+      },
+      {
+        publisher: 'Archysport',
+        title: 'Champions League Standings After Matchday 6: Real Madrid Leads, Barcelona Second, PSG Third',
+        url: 'https://www.archysport.com/2026/12/champions-league-standings-after-matchday-6-real-madrid-leads-barcelona-second-psg-third/',
+        note: 'Points check for the top of the table',
+      },
+    ],
+    title: 'Champions League Matchday 6 Results: Real Madrid Win at Arsenal, Slavia Score Five in Munich, Porto Beat Liverpool',
+    category: 'football',
+    categoryLabel: 'Champions League',
+    authorId: 'elvis',
+    publishedAt: '2026-12-12T07:30:00Z',
+    tags: ['Football', 'Champions League', 'Real Madrid', 'Arsenal', 'Barcelona', 'Manchester City', 'Bayern Munich', 'Liverpool', 'Aston Villa', 'Paris Saint-Germain'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Arsenal_FC%2C_Emirates_stadium_01.jpg/1280px-Arsenal_FC%2C_Emirates_stadium_01.jpg',
+    imageAlt: 'The Emirates Stadium in north London, home of Arsenal',
+    imageCredit: 'Photo: Ank Kumar / CC BY-SA 4.0 via Wikimedia Commons',
+    summary:
+      'Real Madrid won 4–2 at Arsenal and have 18 points from six games. Slavia Prague beat Bayern 5–3 in Munich, Porto won at Anfield, and Barcelona pushed Manchester City out of the top eight. All 18 results and the new table.',
+    body: `
+      <p>Matchday 6 of the Champions League league phase was played on Tuesday 8 and Wednesday 9 December. Real Madrid are still perfect after six games. Bayern Munich lost 5–3 at home to Slavia Prague, and three English clubs were beaten.</p>
+      <p>After <a href="/article/champions-league-matchday-5-results-real-madrid-stay-perfect-liverpool-win-in-brugge-lille-stun-bayern">Matchday 5</a>, Real Madrid led Paris Saint-Germain by two points. They now lead Barcelona by three and PSG by four.</p>
+
+      <h2>All 18 Results</h2>
+      <h3>Tuesday 8 December</h3>
+      <ul>
+        <li>Viking 3–2 Feyenoord</li>
+        <li>Villarreal 4–2 Sabah</li>
+        <li>AEK Athens 3–3 Galatasaray</li>
+        <li>Roma 0–0 Sporting CP</li>
+        <li>Aston Villa 1–1 Paris Saint-Germain</li>
+        <li>Barcelona 2–1 Manchester City</li>
+        <li>Bayern Munich 3–5 Slavia Prague</li>
+        <li>Manchester United 1–1 RB Leipzig</li>
+        <li>Napoli 2–1 Club Brugge</li>
+      </ul>
+      <h3>Wednesday 9 December</h3>
+      <ul>
+        <li>Real Betis 0–0 Como</li>
+        <li>Slovan Bratislava 0–3 Shakhtar Donetsk</li>
+        <li>Liverpool 1–2 Porto</li>
+        <li>Arsenal 2–4 Real Madrid</li>
+        <li>Borussia Dortmund 2–1 Inter</li>
+        <li>PSV Eindhoven 1–1 Atlético Madrid</li>
+        <li>Stuttgart 0–1 Lille</li>
+        <li>LASK 2–2 Fenerbahçe</li>
+        <li>Lens 4–0 Bodø/Glimt</li>
+      </ul>
+
+      <h2>Real Madrid Six From Six</h2>
+      <p>Real Madrid won 4–2 at the Emirates Stadium and are the only team with six wins. Their 18 points almost certainly secure a top-eight place, which means a direct route to the round of 16. Arsenal drew with Dortmund on Matchday 5 and lost here, and they have dropped to ninth on 11 points, level with eighth-placed Sporting CP.</p>
+
+      <h2>Slavia Stun Bayern</h2>
+      <p>Slavia Prague had only one point before this round. They scored five in Munich to beat Bayern 5–3. It is Bayern's second defeat in a row after their loss at Lille on Matchday 5, and they are now 18th with 8 points. That would put them in the knockout play-offs, not the round of 16.</p>
+
+      <h2>Barcelona Up, City Down</h2>
+      <p>Barcelona beat Manchester City 2–1 and moved up to second on 15 points. City are 11th on 10 points and outside the top eight. Paris Saint-Germain needed an 88th-minute equaliser from Willian Pacho to draw 1–1 at Aston Villa, after Leon Goretzka scored for Villa on 35 minutes.</p>
+
+      <h2>Liverpool Beaten at Home</h2>
+      <p>Liverpool won 3–0 in Brugge on Matchday 5 but lost 2–1 at Anfield to Porto. They are still seventh on 12 points, but only one point above ninth. Manchester United drew 1–1 with RB Leipzig and are 20th on 8 points.</p>
+
+      <h2>Other Notable Results</h2>
+      <ul>
+        <li><strong>Napoli 2–1 Club Brugge:</strong> Rasmus Højlund scored after ten minutes, Tresoldi equalised for Brugge on 36 minutes, and Kevin De Bruyne won it with an 81st-minute penalty.</li>
+        <li><strong>AEK Athens 3–3 Galatasaray:</strong> AEK scored in the 92nd minute to save a point. Yılmaz scored twice for Galatasaray.</li>
+        <li><strong>Slovan Bratislava 0–3 Shakhtar:</strong> Slovan have lost all six games and are the only team without a point.</li>
+      </ul>
+
+      <h2>The Table After Matchday 6</h2>
+      <p>The top eight go straight to the round of 16. Teams finishing 9th to 24th go into the knockout play-offs, and the bottom 12 are out.</p>
+      <ol>
+        <li>Real Madrid, 18</li>
+        <li>Barcelona, 15</li>
+        <li>Paris Saint-Germain, 14</li>
+        <li>Como, 13</li>
+        <li>Real Betis, 13</li>
+        <li>Borussia Dortmund, 13</li>
+        <li>Liverpool, 12</li>
+        <li>Sporting CP, 11</li>
+        <li>Arsenal, 11</li>
+        <li>Aston Villa, 10</li>
+        <li>Manchester City, 10</li>
+        <li>Galatasaray, 10</li>
+        <li>Inter, 9</li>
+        <li>Porto, 9</li>
+        <li>Club Brugge, 9</li>
+        <li>Villarreal, 9</li>
+        <li>Fenerbahçe, 9</li>
+        <li>Bayern Munich, 8</li>
+        <li>Atlético Madrid, 8</li>
+        <li>Manchester United, 8</li>
+        <li>Shakhtar Donetsk, 7</li>
+        <li>LASK, 7</li>
+        <li>Stuttgart, 7</li>
+        <li>Viking, 7</li>
+      </ol>
+      <p>Napoli, RB Leipzig, Lille and Bodø/Glimt are also on 7 points but sit 25th to 28th, below the play-off line on the tie-breakers. Below them: Roma 6, Lens 6, PSV 5, Slavia Prague 4, AEK Athens 4, Feyenoord 3, Sabah 3, Slovan Bratislava 0.</p>
+
+      <h2>Our Read</h2>
+      <p>With two rounds left, the table is very tight. Only three points separate fourth place from 12th, and eight teams are on 7 points around the play-off line. Real Madrid are almost certain to finish in the top eight. For Arsenal, Manchester City and Aston Villa, the last two games decide whether they skip the play-offs. Bayern's problem is bigger: two defeats in a row have left them closer to the bottom 12 than to the top eight.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Who leads the Champions League table after Matchday 6?</h3>
+      <p>Real Madrid, with 18 points from six wins. Barcelona are second with 15 and Paris Saint-Germain third with 14.</p>
+      <h3>What was the score in Bayern Munich vs Slavia Prague?</h3>
+      <p>Slavia Prague won 5–3 in Munich.</p>
+      <h3>How many teams qualify for the round of 16?</h3>
+      <p>The top eight go straight through. Teams finishing 9th to 24th play in the knockout play-offs.</p>
+      <h3>How many matchdays are left in the league phase?</h3>
+      <p>Two. Matchdays 7 and 8 are played in January.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Real Madrid won 4–2 at Arsenal and have 18 points from 18.</li>
+        <li>Slavia Prague beat Bayern 5–3 in Munich; Bayern are 18th.</li>
+        <li>Barcelona beat Manchester City 2–1 and moved up to second; City are 11th.</li>
+        <li>Porto won 2–1 at Liverpool, who are still seventh.</li>
+      </ul>
+      <p><em>Results and the table are from the sources below, which agree on every score. Goalscorers are given only where we could confirm them. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
+    id: 'pl-2026-27-chelsea-3-0-liverpool',
+    slug: 'chelsea-3-0-liverpool-caicedo-header-and-late-goals-beat-ten-man-reds',
+    sources: [
+      {
+        publisher: 'Al Jazeera (AFP)',
+        title: 'Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds',
+        url: 'https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds',
+        note: 'Goals, Barcola red card, penalty appeals and league positions',
+      },
+      {
+        publisher: 'Sky Sports',
+        title: 'Chelsea 3-0 Liverpool: Moises Caicedo, Emmanuel Emegha and Estevao on target as Blues beat 10-man visitors',
+        url: 'https://www.skysports.com/football/chelsea-vs-liverpool/report/559577',
+        note: 'Goal minutes and the sending-off',
+      },
+      {
+        publisher: 'World in Sport',
+        title: 'Premier League Weekend Round-Up: 5–6 December 2026',
+        url: 'https://worldinsport.com/premier-league-weekend-round-up-5-6-december-2026/',
+        note: 'Other results and the table after Matchweek 14',
+      },
+    ],
+    title: 'Chelsea 3-0 Liverpool: Caicedo Header and Late Goals Beat Ten-Man Reds',
+    category: 'football',
+    categoryLabel: 'Premier League',
+    authorId: 'elvis',
+    publishedAt: '2026-12-12T08:00:00Z',
+    tags: ['Football', 'Premier League', 'Chelsea', 'Liverpool', 'Moisés Caicedo', 'Bradley Barcola', 'Xabi Alonso', 'Andoni Iraola'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_06.jpg/1280px-Chelsea_Football_Club%2C_Stamford_Bridge_%28Ank_kumar%29_06.jpg',
+    imageAlt: 'Stamford Bridge, home of Chelsea Football Club, in west London',
+    imageCredit: 'Photo: Ank Kumar / CC BY-SA 4.0 via Wikimedia Commons',
+    summary:
+      'Chelsea beat Liverpool 3-0 at Stamford Bridge. Moisés Caicedo headed the opener, Bradley Barcola was sent off for Liverpool on the hour, and substitutes Emmanuel Emegha and Estêvão scored late. It was Liverpool’s first away league defeat of the season.',
+    body: `
+      <p>Chelsea beat Liverpool 3-0 at Stamford Bridge on Saturday 5 December. Moisés Caicedo scored with a header in the first half, Liverpool's Bradley Barcola was sent off after an hour, and two substitutes, Emmanuel Emegha and Estêvão, scored in the last ten minutes. It was Liverpool's first away defeat in the Premier League this season.</p>
+      <p>Two weeks earlier, Chelsea <a href="/article/chelsea-1-4-leeds-okafor-double-ends-a-27-year-wait-at-stamford-bridge">lost 4-1 at home to Leeds</a>, and Xabi Alonso said his team were in "a fragile moment". This was their second league win in four days, after a 2-1 win over Crystal Palace on Wednesday that came from two goals in stoppage time.</p>
+
+      <h2>The Goals</h2>
+      <ul>
+        <li><strong>17' Moisés Caicedo, 1-0.</strong> Pedro Neto's corner reached the six-yard box and Caicedo headed it past Alisson Becker.</li>
+        <li><strong>82' Emmanuel Emegha, 2-0.</strong> Cole Palmer's shot hit the post and the rebound fell to Emegha, who tapped it in.</li>
+        <li><strong>87' Estêvão, 3-0.</strong> The Brazilian ran through and rolled a calm finish past Alisson.</li>
+      </ul>
+
+      <h2>Barcola's Red Card</h2>
+      <p>Barcola was first booked for kicking the ball away in frustration after a poor touch took it out of play. On the hour, chasing back towards his own penalty area, he pulled down Pep Chavarria from behind and got a second yellow card. Liverpool played the last 30 minutes with ten men.</p>
+
+      <h2>Other Key Moments</h2>
+      <ul>
+        <li>In the first minute, Florian Wirtz ran through Chelsea's defence and forced a save from Emiliano Martínez.</li>
+        <li>Chelsea wanted a penalty when Danny Welbeck went down after contact with Virgil van Dijk. The referee said no.</li>
+        <li>A Chelsea appeal for handball against Milos Kerkez was also turned down, and VAR did not step in.</li>
+        <li>Before Emegha's goal, Palmer had already hit the post once. Alisson also saved a free kick from Morgan Rogers.</li>
+      </ul>
+
+      <h2>The Table</h2>
+      <p>Arsenal drew 1-1 at Tottenham on Sunday. Their lead over Liverpool is now six points. The top eight after Matchweek 14:</p>
+      <ol>
+        <li>Arsenal, 31</li>
+        <li>Manchester City, 27</li>
+        <li>Liverpool, 25</li>
+        <li>Brighton, 24</li>
+        <li>Leeds United, 23</li>
+        <li>Brentford, 22</li>
+        <li>Chelsea, 22</li>
+        <li>Bournemouth, 22</li>
+      </ol>
+      <p>Chelsea were sixth after Saturday's games and finished the weekend seventh on goal difference. They are three points behind Liverpool. World in Sport called it Chelsea's biggest league win over Liverpool in 21 years. Chelsea won 4-1 at Anfield in October 2005.</p>
+
+      <h2>Other Matchweek 14 Results</h2>
+      <ul>
+        <li>Aston Villa 3-3 Crystal Palace</li>
+        <li>Bournemouth 0-2 Hull City</li>
+        <li>Leeds United 2-1 Ipswich Town</li>
+        <li>Manchester United 3-1 Coventry City</li>
+        <li>Nottingham Forest 0-0 Brighton</li>
+        <li>Brentford 1-1 Manchester City</li>
+        <li>Everton 2-2 Fulham</li>
+        <li>Newcastle United 0-1 Sunderland</li>
+        <li>Tottenham 1-1 Arsenal</li>
+      </ul>
+
+      <h2>Our Read</h2>
+      <p>Two weeks after the Leeds defeat, this was a much better Chelsea. They took the lead from a set piece, kept Liverpool quiet and used the bench well: both late goals came from substitutes. Liverpool had chances early on, but Barcola's two bookings, both avoidable, ended any hope of a comeback. Four days later Liverpool also lost at home to Porto in the Champions League. They are now six points behind Arsenal in the league.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Who scored in Chelsea vs Liverpool?</h3>
+      <p>Moisés Caicedo (17'), Emmanuel Emegha (82') and Estêvão (87') scored for Chelsea.</p>
+      <h3>Why was Bradley Barcola sent off?</h3>
+      <p>He was shown a second yellow card on the hour for pulling down Pep Chavarria. His first booking was for kicking the ball away.</p>
+      <h3>Where are Chelsea and Liverpool in the table?</h3>
+      <p>After Matchweek 14, Liverpool are third on 25 points and Chelsea seventh on 22.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Chelsea beat Liverpool 3-0, their second league win in four days.</li>
+        <li>Caicedo's header put Chelsea ahead; substitutes Emegha and Estêvão scored late.</li>
+        <li>Barcola was sent off for two yellow cards after an hour.</li>
+        <li>Liverpool lost away in the league for the first time this season and are six points behind Arsenal.</li>
+      </ul>
+      <p><em>Goals, cards and incidents are from the sources below. The 21-year claim is from World in Sport. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
     id: 'f1-2026-qatar-preview',
     slug: 'qatar-grand-prix-2026-preview-mercedes-fly-in-practice-as-tyre-limits-force-two-stops',
     sources: [
