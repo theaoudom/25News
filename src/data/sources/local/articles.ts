@@ -413,6 +413,93 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'pl-2026-27-man-city-v-chelsea-preview',
+    slug: 'manchester-city-vs-chelsea-preview-maresca-faces-his-old-club-as-alonso-chases-a-third-straight-win',
+    sources: [
+      {
+        publisher: 'SB Nation (via Yahoo Sports)',
+        title: 'Manchester City vs. Chelsea, Premier League: Preview, team news, how to watch',
+        url: 'https://sports.yahoo.com/soccer/articles/manchester-city-vs-chelsea-premier-024119047.html',
+        note: 'Kick-off time, referee, team news and Xabi Alonso quotes (via Football.London)',
+      },
+      {
+        publisher: 'City Xtra (via Yahoo Sports)',
+        title: 'Chelsea Are a Good Team With a Very Good Manager, Says Enzo Maresca Ahead of Manchester City Visit',
+        url: 'https://sports.yahoo.com/soccer/articles/chelsea-good-team-very-good-203000165.html',
+        note: 'Maresca press conference quotes and Chelsea’s recent run',
+      },
+      {
+        publisher: 'SportsJOE',
+        title: 'Maresca on City form and Chelsea return',
+        url: 'https://www.sportsjoe.ie/football/maresca-man-city-chelsea-performances-no-regrets-press-conference-367035',
+        note: 'Maresca quotes, City’s league run and the Barcelona defeat',
+      },
+      {
+        publisher: 'World in Sport',
+        title: 'Premier League Weekend Round-Up: 5–6 December 2026',
+        url: 'https://worldinsport.com/premier-league-weekend-round-up-5-6-december-2026/',
+        note: 'Table after Matchweek 14',
+      },
+    ],
+    title: 'Manchester City vs Chelsea Preview: Maresca Faces His Old Club as Alonso Chases a Third Straight Win',
+    category: 'football',
+    categoryLabel: 'Premier League',
+    authorId: 'elvis',
+    publishedAt: '2026-12-12T09:20:00Z',
+    tags: ['Football', 'Premier League', 'Manchester City', 'Chelsea', 'Enzo Maresca', 'Xabi Alonso', 'Preview'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Etihad_Stadium.jpg/1280px-Etihad_Stadium.jpg',
+    imageAlt: 'The Etihad Stadium in Manchester, home of Manchester City',
+    imageCredit: 'Photo: Cléria De Souza / CC BY 2.0 via Wikimedia Commons',
+    summary:
+      'Second-placed Manchester City host seventh-placed Chelsea at the Etihad on Saturday 12 December at 17:30 GMT. Enzo Maresca faces the club he left less than a year ago, and Xabi Alonso’s Chelsea arrive after wins over Crystal Palace and Liverpool.',
+    body: `
+      <p>Manchester City play Chelsea at the Etihad Stadium on Saturday 12 December. Kick-off is at 17:30 GMT. City are second in the Premier League on 27 points, four behind leaders Arsenal. Chelsea are seventh on 22 points, five behind City. The referee is Sam Barrott, and Paul Tierney is the VAR.</p>
+      <p>It is also the first time Enzo Maresca faces Chelsea as City manager. He left Stamford Bridge less than a year ago, and Chelsea are now managed by Xabi Alonso.</p>
+
+      <h2>Manchester City: Good Performances, Mixed Results</h2>
+      <p>City started the season with <a href="/article/seven-from-seven-enzo-maresca-sets-a-premier-league-record-at-manchester-city">seven league wins in a row</a>, making Maresca the first manager to win his first seven Premier League games in charge of a club. Since then the results have been harder to come by. City have dropped points away at Arsenal and at home to Brighton, and last weekend they drew 1-1 at Brentford. On Tuesday they lost 2-1 at Barcelona in the Champions League, a defeat that pushed them out of the top eight in the league phase. According to Opta figures quoted by SportsJOE, Barcelona had 16 shots to City's 8 that night.</p>
+      <p>Maresca does not think the performances are the problem. Speaking about the league games City did not win, he said, as reported by SportsJOE: "they are all games we didn't win... but I think they are games we did enough to win the game."</p>
+      <p><strong>Team news:</strong> SB Nation lists Mateo Kovačić as City's only unavailable player.</p>
+
+      <h2>Chelsea: Two Wins After a Bad Run</h2>
+      <p>Chelsea's form has turned quickly. They lost three league games in a row, including a <a href="/article/chelsea-1-4-leeds-okafor-double-ends-a-27-year-wait-at-stamford-bridge">4-1 home defeat to Leeds</a>. Then they came from behind to beat Crystal Palace with two goals in stoppage time, and last Saturday they <a href="/article/chelsea-3-0-liverpool-caicedo-header-and-late-goals-beat-ten-man-reds">beat Liverpool 3-0</a> at Stamford Bridge.</p>
+      <p>"I'm happy with how things have developed for us, especially in the last couple of games," Alonso said, according to Football.London. He added: "And tomorrow we have a great opportunity to play in a context that will be very demanding."</p>
+      <p><strong>Team news:</strong> João Pedro is still out. Maxence Lacroix is expected to be available after missing the last five weeks. Emmanuel Emegha, who scored against Liverpool, has four goals in his first five Premier League games, according to SB Nation.</p>
+
+      <h2>Maresca Against His Old Club</h2>
+      <p>Maresca spent 18 months at Chelsea. "It will be a nice feeling, I spent 18 months there," he said at his press conference, according to SportsJOE. He also said he had no regrets about how his time there ended.</p>
+      <p>He knows many of Chelsea's players well. Cole Palmer and Morgan Rogers both played for him in City's under-21 side before they left the club. Maresca also said Chelsea look different under Alonso: "I think they're a good team with a very good manager," he said, as reported by City Xtra. "But with the new manager, they play in a different way."</p>
+
+      <h2>What Is at Stake</h2>
+      <ul>
+        <li><strong>For City:</strong> a win would take them to 30 points, one behind Arsenal until the leaders play their own game this weekend. A defeat would leave them only two points ahead of Chelsea.</li>
+        <li><strong>For Chelsea:</strong> a win would take them to 25 points, two behind City and level with third-placed Liverpool before the rest of the weekend's games.</li>
+      </ul>
+
+      <h2>Our Read</h2>
+      <p>On paper, City are the stronger side, they are at home, and they have almost no injuries. But their recent results have not matched their performances, and Chelsea arrive with confidence after two wins in four days. The key may be Chelsea's set pieces and their bench: against Liverpool, they scored from a corner and twice through substitutes. For Maresca, beating his former club would be the clearest answer to the questions about City's recent run.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What time is Manchester City vs Chelsea?</h3>
+      <p>Kick-off is at 17:30 GMT on Saturday 12 December 2026 at the Etihad Stadium.</p>
+      <h3>Who is the referee for Manchester City vs Chelsea?</h3>
+      <p>Sam Barrott, with Paul Tierney as the VAR.</p>
+      <h3>Where are Manchester City and Chelsea in the table?</h3>
+      <p>City are second on 27 points and Chelsea seventh on 22 points after 14 games.</p>
+      <h3>Did Enzo Maresca manage Chelsea?</h3>
+      <p>Yes. He spent 18 months at Chelsea before leaving less than a year ago. This is his first game against them as Manchester City manager.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Second plays seventh at the Etihad, with five points between the teams.</li>
+        <li>Maresca faces Chelsea for the first time since leaving the club.</li>
+        <li>City lost at Barcelona on Tuesday; Chelsea have won their last two league games.</li>
+        <li>Kovačić is City's only absentee; João Pedro is out for Chelsea, and Lacroix is expected back.</li>
+      </ul>
+      <p><em>Fixture details, team news and quotes are from the sources below and were correct when this was published, before kick-off. The "Our Read" section is analysis, not a prediction of the result.</em></p>
+    `,
+  },
+  {
     id: 'f1-2026-abu-dhabi-result',
     slug: 'abu-dhabi-grand-prix-2026-result-verstappen-wins-the-finale-as-norris-penalty-hands-red-bull-third',
     sources: [
