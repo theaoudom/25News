@@ -439,7 +439,7 @@ const RAW: RawArticle[] = [
     category: 'football',
     categoryLabel: 'Premier League',
     authorId: 'elvis',
-    publishedAt: '2026-12-14T09:00:00Z',
+    publishedAt: '2026-12-13T18:00:00Z',
     tags: ['Football', 'Premier League', 'Manchester City', 'Chelsea', 'Enzo Maresca', 'Xabi Alonso', 'Erling Haaland', 'Cole Palmer', 'VAR'],
     imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Etihad_Stadium.jpg/1280px-Etihad_Stadium.jpg',
     imageAlt: 'The Etihad Stadium in Manchester, where Manchester City drew 3-3 with Chelsea',
