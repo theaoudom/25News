@@ -413,6 +413,98 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'pl-2026-27-man-city-3-3-chelsea',
+    slug: 'manchester-city-3-3-chelsea-two-var-checks-decide-a-six-goal-draw-in-marescas-first-game-against-his-old-club',
+    sources: [
+      {
+        publisher: 'ESPN',
+        title: 'Man City 3-3 Chelsea (Dec 12, 2026) Game Analysis',
+        url: 'https://www.espn.com/soccer/report/_/gameId/401878742',
+        note: 'Goals, VAR checks, attendance and the table after Matchweek 15',
+      },
+      {
+        publisher: 'NBC Sports',
+        title: 'Manchester City 3-3 Chelsea: Recap, video highlights, scorers, analysis after VAR controversy',
+        url: 'https://www.nbcsports.com/soccer/live/manchester-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-12',
+        note: 'Assists, VAR reviews and the Emegha injury',
+      },
+      {
+        publisher: 'Yahoo Sports (CityXtra)',
+        title: 'Match Report & Player Ratings: Manchester City 3-3 Chelsea (Premier League)',
+        url: 'https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-195025256.html',
+        note: 'Goal minutes, the own goal and key saves',
+      },
+    ],
+    title: 'Manchester City 3-3 Chelsea: Two VAR Checks Decide a Six-Goal Draw in Maresca’s First Game Against His Old Club',
+    category: 'football',
+    categoryLabel: 'Premier League',
+    authorId: 'elvis',
+    publishedAt: '2026-12-14T09:00:00Z',
+    tags: ['Football', 'Premier League', 'Manchester City', 'Chelsea', 'Enzo Maresca', 'Xabi Alonso', 'Erling Haaland', 'Cole Palmer', 'VAR'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Etihad_Stadium.jpg/1280px-Etihad_Stadium.jpg',
+    imageAlt: 'The Etihad Stadium in Manchester, where Manchester City drew 3-3 with Chelsea',
+    imageCredit: 'Photo: Cléria De Souza / CC BY 2.0 via Wikimedia Commons',
+    summary:
+      'Manchester City and Chelsea drew 3-3 at the Etihad. Chelsea led twice, City came back twice, and both of the last two goals were decided by long VAR checks: Cole Palmer’s goal was given after an offside review, and Levi Colwill’s late own goal was allowed to stand.',
+    body: `
+      <p>Manchester City and Chelsea drew 3-3 at the Etihad Stadium on Saturday 12 December. Chelsea scored first, City scored twice to lead 2-1, Chelsea scored twice to lead 3-2, and City equalised with six minutes left through a Levi Colwill own goal. The crowd was 60,356.</p>
+      <p>It was Enzo Maresca's first game against Chelsea since he left Stamford Bridge on New Year's Day. In our <a href="/article/manchester-city-vs-chelsea-preview-maresca-faces-his-old-club-as-alonso-chases-a-third-straight-win">preview</a>, Xabi Alonso's Chelsea were chasing a third straight league win. They came within six minutes of it.</p>
+
+      <h2>The Goals</h2>
+      <ul>
+        <li><strong>20' Levi Colwill, 0-1.</strong> Morgan Rogers played a free kick short to Pedro Neto on the right. Neto drove a low cross across the six-yard box and Colwill put it in.</li>
+        <li><strong>52' Erling Haaland, 1-1.</strong> Jérémy Doku found Haaland about ten yards out, and he finished first time.</li>
+        <li><strong>62' Iliman Ndiaye, 2-1.</strong> Elliot Anderson ran into the box past two defenders and set up Ndiaye.</li>
+        <li><strong>74' Morgan Rogers, 2-2.</strong> From a Neto corner, Rogers got to the ball first at the near post and put it past Gianluigi Donnarumma.</li>
+        <li><strong>78' Cole Palmer, 2-3.</strong> Palmer poked the ball in from close range. It was first ruled out for offside, then given after a long VAR check.</li>
+        <li><strong>84' Levi Colwill (own goal), 3-3.</strong> Joško Gvardiol crossed towards Marc Guéhi. Goalkeeper Emiliano Martínez and Colwill collided, and the ball went in.</li>
+      </ul>
+
+      <h2>The Two VAR Checks</h2>
+      <p>Both of the last two goals took a long time to confirm. For Palmer's goal, VAR checked for offside and decided he was onside, so the goal stood. For the equaliser, VAR checked whether Gvardiol was offside and whether Guéhi had fouled the goalkeeper. It found neither, and the goal stood. ESPN reported that City fans grew angry during the delay. Alonso summed it up as one decision for Chelsea and one against them.</p>
+
+      <h2>Other Key Moments</h2>
+      <ul>
+        <li>Chelsea striker Emmanuel Emegha went off injured before the half-hour and was replaced by Danny Welbeck.</li>
+        <li>Before Rogers' equaliser, Martínez saved a close-range shot from Ayyoub Bouaddi.</li>
+        <li>Romeo Lavia blocked a shot from Antoine Semenyo that looked likely to go in.</li>
+        <li>In stoppage time, Martínez saved again from Ndiaye at close range to keep the draw.</li>
+      </ul>
+
+      <h2>The Table</h2>
+      <p>Arsenal beat Bournemouth 4-1 on Sunday and are now six points clear. The top seven after Matchweek 15:</p>
+      <ol>
+        <li>Arsenal, 34</li>
+        <li>Manchester City, 28</li>
+        <li>Brighton, 27</li>
+        <li>Liverpool, 26</li>
+        <li>Brentford, 25</li>
+        <li>Leeds United, 24</li>
+        <li>Chelsea, 23</li>
+      </ol>
+
+      <h2>Our Read</h2>
+      <p>City played much better after half-time and turned the game in ten minutes, but they could not hold the lead. Chelsea showed the same spirit as in their <a href="/article/chelsea-3-0-liverpool-caicedo-header-and-late-goals-beat-ten-man-reds">3-0 win over Liverpool</a>, coming back from 2-1 down after losing Emegha to injury early on. For City, the bigger problem is the gap: they started the day close to Arsenal and ended the weekend six points behind.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What was the score in Man City vs Chelsea?</h3>
+      <p>It finished 3-3 at the Etihad on 12 December 2026.</p>
+      <h3>Who scored in Man City 3-3 Chelsea?</h3>
+      <p>For City: Erling Haaland (52'), Iliman Ndiaye (62') and a Levi Colwill own goal (84'). For Chelsea: Levi Colwill (20'), Morgan Rogers (74') and Cole Palmer (78').</p>
+      <h3>Why did VAR take so long?</h3>
+      <p>VAR checked Palmer's goal for offside and the equaliser for offside and a foul on the goalkeeper. Both goals stood.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>City and Chelsea drew 3-3, with Chelsea leading twice.</li>
+        <li>Colwill scored at both ends: Chelsea's opener and City's late equaliser.</li>
+        <li>Palmer's goal and the own goal both stood after long VAR checks.</li>
+        <li>City are second, six points behind Arsenal; Chelsea stay seventh on 23 points.</li>
+      </ul>
+      <p><em>Goals, VAR checks and the table are from the sources below. The sources differ slightly on some details: one gives Palmer's goal at 82' and credits the own goal to Martínez. We use the minutes and credit given by ESPN and Yahoo Sports. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
     id: 'pl-2026-27-man-city-v-chelsea-preview',
     slug: 'manchester-city-vs-chelsea-preview-maresca-faces-his-old-club-as-alonso-chases-a-third-straight-win',
     sources: [
