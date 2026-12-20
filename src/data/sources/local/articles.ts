@@ -451,7 +451,7 @@ const RAW: RawArticle[] = [
     category: 'football',
     categoryLabel: 'Premier League',
     authorId: 'elvis',
-    publishedAt: '2026-12-20T06:30:00Z',
+    publishedAt: '2026-12-20T06:10:00Z',
     tags: ['Football', 'Premier League', 'Arsenal', 'Manchester United', 'Mikel Arteta', 'Mauricio Pochettino', 'Preview'],
     imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Arsenal_FC%2C_Emirates_stadium_01.jpg/1280px-Arsenal_FC%2C_Emirates_stadium_01.jpg',
     imageAlt: 'The Emirates Stadium in north London, where Arsenal host Manchester United',
