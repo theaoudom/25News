@@ -413,6 +413,120 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'pl-2026-27-md16-saturday-roundup',
+    slug: 'premier-league-saturday-roundup-gakpo-double-sinks-spurs-haaland-beats-hull-newcastle-hit-four-at-brentford',
+    sources: [
+      {
+        publisher: 'Sky Sports',
+        title: 'Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League',
+        url: 'https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/7118417785078576232',
+        note: 'Liverpool goals and their move to third',
+      },
+      {
+        publisher: 'ESPN',
+        title: 'Liverpool 2-1 Spurs (Dec 19, 2026) Game Analysis',
+        url: 'https://www.espn.com/soccer/report/_/gameId/401879200',
+        note: 'Goal minutes, assists and Spurs’ record at Anfield',
+      },
+      {
+        publisher: 'Liverpool FC',
+        title: 'Match report: Cody Gakpo scores twice as Liverpool beat Tottenham',
+        url: 'https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league',
+        note: 'Club match report',
+      },
+      {
+        publisher: 'Sky Sports',
+        title: 'Man City 2-1 Hull City - Match Report & Highlights',
+        url: 'https://skysports.com/football/manchester-city-vs-hull-city/7406770667331740232',
+        note: 'Haaland’s goals and Hull’s late reply',
+      },
+      {
+        publisher: 'The Tribune',
+        title: 'Haaland brace fires Manchester City to 2–1 victory over Hull City, Barnes double inspires Newcastle’s 4–1 rout of Brentford',
+        url: 'https://tribuneindia.com/news/brentford/premier-league-haaland-brace-fires-manchester-city-to-2-1-victory-over-hull-city-barnes-double-inspires-newcastles-4-1-rout-of-brentford',
+        note: 'Brentford v Newcastle goals and red card',
+      },
+      {
+        publisher: 'Geo Super',
+        title: 'Haaland helps Manchester City down Hull, Leeds beat 10-man Fulham',
+        url: 'https://www.geosuper.tv/latest/62171-haaland-helps-manchester-city-down-hull-leeds-beat-10-man-fulham',
+        note: 'Leeds v Fulham goals',
+      },
+      {
+        publisher: 'ESPN',
+        title: 'Bournemouth 1-1 Coventry (Dec 19, 2026) Game Analysis',
+        url: 'https://www.espn.com/soccer/report/_/gameId/401878740',
+        note: 'Goals, match stats and the table position of both teams',
+      },
+    ],
+    title: 'Premier League Saturday Roundup: Gakpo Double Sinks Spurs, Haaland Beats Hull, Newcastle Hit Four at Brentford',
+    category: 'football',
+    categoryLabel: 'Premier League',
+    authorId: 'elvis',
+    publishedAt: '2026-12-20T06:00:00Z',
+    tags: ['Football', 'Premier League', 'Liverpool', 'Tottenham Hotspur', 'Manchester City', 'Newcastle United', 'Leeds United', 'Cody Gakpo', 'Erling Haaland'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/1280px-Liverpool_anfield_road_stadium.jpg',
+    imageAlt: 'Anfield, Liverpool’s stadium, where Liverpool beat Tottenham 2-1',
+    imageCredit: 'Photo: Arne Müseler / CC BY-SA 3.0 DE via Wikimedia Commons',
+    summary:
+      'Five Premier League games were played on Saturday 19 December. Cody Gakpo scored twice as Liverpool beat Tottenham 2-1 and moved up to third. Erling Haaland also scored twice in Manchester City’s 2-1 win over Hull. Newcastle won 4-1 at ten-man Brentford, Leeds beat Fulham 3-0, and Coventry got a late draw at Bournemouth.',
+    body: `
+      <p>Five Premier League games were played on Saturday 19 December, in Matchweek 16. The two biggest clubs in action both won 2-1, and both had one player to thank. Cody Gakpo scored twice for Liverpool against Tottenham. Erling Haaland scored twice for Manchester City against Hull. Here is every result.</p>
+
+      <h2>All Saturday Results</h2>
+      <ul>
+        <li><strong>Liverpool 2-1 Tottenham Hotspur</strong></li>
+        <li><strong>Manchester City 2-1 Hull City</strong></li>
+        <li><strong>Brentford 1-4 Newcastle United</strong></li>
+        <li><strong>Leeds United 3-0 Fulham</strong></li>
+        <li><strong>Bournemouth 1-1 Coventry City</strong></li>
+      </ul>
+
+      <h2>Liverpool 2-1 Tottenham: Gakpo Scores Both</h2>
+      <p>Liverpool took the lead at Anfield in the 37th minute. Spurs midfielder Mateus Fernandes lost the ball, Florian Wirtz passed to Gakpo, and Gakpo scored. Tottenham equalised ten minutes after half-time: James Maddison dribbled into space in front of the Kop and finished calmly.</p>
+      <p>The winner came seven minutes from the end. Gakpo scored with a strong header, set up by Bradley Barcola. Sky Sports reported that the win moved Liverpool up to third. ESPN noted that Spurs have now gone 16 Premier League games at Anfield without a win.</p>
+      <p>Tottenham completed 479 passes, more than Liverpool, according to ESPN, but they could not find a second goal. For Liverpool, it was a good answer to last weekend's 0-0 home draw with Leeds and their <a href="/article/chelsea-3-0-liverpool-caicedo-header-and-late-goals-beat-ten-man-reds">3-0 defeat at Chelsea</a>.</p>
+
+      <h2>Manchester City 2-1 Hull: Haaland Again</h2>
+      <p>Haaland put City ahead with a header in the first half and scored again late in the game. Reports give the second goal at the 76th or 77th minute. Hull did not give up. In the 86th minute, goalkeeper Gianluigi Donnarumma made a mistake and Ilyas Ansah scored for Hull. City held on for the last few minutes.</p>
+      <p>A week after the <a href="/article/manchester-city-3-3-chelsea-two-var-checks-decide-a-six-goal-draw-in-marescas-first-game-against-his-old-club">3-3 draw with Chelsea</a>, Enzo Maresca's team got back to winning, but Hull made them work hard until the end. City stay second.</p>
+
+      <h2>Brentford 1-4 Newcastle: A Red Card Changes Everything</h2>
+      <p>Brentford started perfectly. Dango Ouattara scored in the fourth minute. The game turned when Brentford goalkeeper Caoimhín Kelleher was sent off. Harvey Barnes scored the free kick that followed, in the 34th minute, to make it 1-1.</p>
+      <p>Against ten men, Newcastle took control early in the second half. Joelinton scored in the 47th minute, Barnes added his second shortly after, and Matías Fernández-Pardo made it 4-1 in the 57th minute.</p>
+
+      <h2>Leeds 3-0 Fulham: Calvert-Lewin Makes Up for a Miss</h2>
+      <p>Fulham played most of the second half with ten men, but Leeds needed a long time to make it count. In the 78th minute, Bernd Leno saved a Dominic Calvert-Lewin penalty, but Calvert-Lewin scored the rebound. Daniel James made it 2-0 in the 86th minute, and Calvert-Lewin scored again in stoppage time.</p>
+
+      <h2>Bournemouth 1-1 Coventry: A Late Header Saves a Point</h2>
+      <p>Bournemouth had almost everything except the win. ESPN's numbers show 71% possession, 22 shots and 14 corners for the home side, against 7 shots for Coventry. António Silva scored in first-half stoppage time. With one minute left, substitute Tatsuhiro Sakamoto headed in the equaliser. ESPN reported it was Coventry's first away point of the Premier League season. Bournemouth are tenth on 23 points and Coventry are 14th on 16 points.</p>
+
+      <h2>What It Means at the Top</h2>
+      <p>Going into the weekend, Arsenal were top on 34 points, six ahead of City. City's win cuts that gap to three points until Arsenal play their game this weekend. Liverpool's win takes them to third. The rest of Matchweek 16 is still to be played.</p>
+
+      <h2>Our Read</h2>
+      <p>Both big winners on Saturday relied on their main striker. Gakpo and Haaland scored all four goals for Liverpool and City between them. Neither team was at its best, and both conceded to a team that kept going. The most one-sided game was at Brentford, where a red card in the first half turned a 1-0 lead into a 4-1 defeat.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Who scored for Liverpool against Tottenham?</h3>
+      <p>Cody Gakpo scored both goals, in the 37th and 83rd minutes. James Maddison scored for Tottenham.</p>
+      <h3>Who scored for Manchester City against Hull?</h3>
+      <p>Erling Haaland scored both City goals. Ilyas Ansah scored for Hull in the 86th minute.</p>
+      <h3>Why did Brentford lose 4-1 to Newcastle?</h3>
+      <p>Brentford led 1-0, but goalkeeper Caoimhín Kelleher was sent off before half-time. Newcastle scored four times against ten men.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Gakpo's two goals gave Liverpool a 2-1 win over Spurs and moved them up to third.</li>
+        <li>Haaland scored twice as City beat Hull 2-1 and stayed second.</li>
+        <li>Harvey Barnes scored twice as Newcastle won 4-1 at Brentford after Kelleher's red card.</li>
+        <li>Calvert-Lewin scored twice in Leeds' 3-0 win over ten-man Fulham.</li>
+        <li>Sakamoto's 89th-minute header earned Coventry a 1-1 draw at Bournemouth.</li>
+      </ul>
+      <p><em>Scores, scorers and statistics are from the sources below. Sources differ slightly on the minute of Haaland's second goal (76th or 77th). The "Our Read" section is analysis. Arsenal's points total is from before this weekend's games.</em></p>
+    `,
+  },
+  {
     id: 'pl-2026-27-man-city-3-3-chelsea',
     slug: 'manchester-city-3-3-chelsea-two-var-checks-decide-a-six-goal-draw-in-marescas-first-game-against-his-old-club',
     sources: [
