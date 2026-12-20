@@ -413,6 +413,105 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'pl-2026-27-arsenal-v-man-utd-preview',
+    slug: 'arsenal-vs-manchester-united-preview-leaders-host-pochettinos-struggling-side',
+    sources: [
+      {
+        publisher: 'Arsenal.com',
+        title: 'Preview: Arsenal v Manchester United',
+        url: 'https://www.arsenal.com/news/preview-arsenal-v-manchester-united-ag0cd6c4vAeK',
+        note: 'Club preview and Arsenal team news',
+      },
+      {
+        publisher: 'Manchester United',
+        title: 'Team news for Arsenal encounter',
+        url: 'https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter',
+        note: 'United team news and Pochettino’s comments',
+      },
+      {
+        publisher: 'Sports Mole',
+        title: 'Team News: Arsenal vs. Man Utd injury, suspension lists, predicted XIs',
+        url: 'https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/arsenal-vs-man-utd-injury-suspension-lists-predicted-xis_611451.html',
+        note: 'Injury lists for both teams',
+      },
+      {
+        publisher: 'Sky Sports',
+        title: 'Football Scores & Fixtures, 20 December 2026',
+        url: 'https://www.skysports.com/football-scores-fixtures/2026-12-20',
+        note: 'Kick-off time and Sunday fixtures',
+      },
+      {
+        publisher: 'Sport News Africa',
+        title: 'Premier League fixtures: weekend schedule and kick-off times (19-21 December 2026)',
+        url: 'https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-19-21-december-2026/',
+        note: 'Table before the weekend',
+      },
+    ],
+    title: 'Arsenal vs Manchester United Preview: The Leaders Host Pochettino’s Struggling Side',
+    category: 'football',
+    categoryLabel: 'Premier League',
+    authorId: 'elvis',
+    publishedAt: '2026-12-20T06:30:00Z',
+    tags: ['Football', 'Premier League', 'Arsenal', 'Manchester United', 'Mikel Arteta', 'Mauricio Pochettino', 'Preview'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Arsenal_FC%2C_Emirates_stadium_01.jpg/1280px-Arsenal_FC%2C_Emirates_stadium_01.jpg',
+    imageAlt: 'The Emirates Stadium in north London, where Arsenal host Manchester United',
+    imageCredit: 'Photo: Ank Kumar / CC BY-SA 4.0 via Wikimedia Commons',
+    summary:
+      'Arsenal host Manchester United at the Emirates on Sunday 20 December at 16:30 GMT. Arsenal started the weekend top with 34 points. United are 19th with 11 points and have a long injury list. Manchester City’s win on Saturday means Arsenal need a result to stay six points clear.',
+    body: `
+      <p>Arsenal play Manchester United at the Emirates Stadium on Sunday 20 December. Kick-off is at <strong>16:30 GMT</strong> (4:30pm UK time). It is the last game of Sunday's Premier League programme, after Brighton v Ipswich, Nottingham Forest v Everton and Sunderland v Crystal Palace at 14:00.</p>
+
+      <h2>Why This Game Matters</h2>
+      <p>The two clubs are at opposite ends of the table. Arsenal started the weekend top with 34 points from 15 games. United started it 19th with 11 points, 23 points behind them.</p>
+      <p>On Saturday, Manchester City <a href="/article/premier-league-saturday-roundup-gakpo-double-sinks-spurs-haaland-beats-hull-newcastle-hit-four-at-brentford">beat Hull 2-1</a> to move within three points of Arsenal. A win today would put Mikel Arteta's side six points clear again before Christmas.</p>
+
+      <h2>Form</h2>
+      <ul>
+        <li><strong>Arsenal:</strong> beat Bournemouth 4-1 last Sunday. That win ended a six-game winless run, so the mood is better but the run is still fresh.</li>
+        <li><strong>Manchester United:</strong> lost 2-1 at Crystal Palace in their last game.</li>
+      </ul>
+
+      <h2>Team News: Arsenal</h2>
+      <ul>
+        <li><strong>Bukayo Saka</strong> is out with a thigh (quad) injury. Arteta said he could be back in training soon.</li>
+        <li><strong>Martín Zubimendi</strong> is a doubt. Sources disagree: Arsenal's own preview suggests he is back in contention, while others list him as doubtful or out.</li>
+        <li>William Saliba is expected to keep his place, and Kai Havertz, who scored a penalty against Bournemouth, is likely to lead the attack.</li>
+      </ul>
+
+      <h2>Team News: Manchester United</h2>
+      <ul>
+        <li><strong>Out:</strong> Benjamin Šeško (shin), Leny Yoro (thigh), Carlos Baleba (thigh) and Manuel Ugarte (knee), according to Sports Mole.</li>
+        <li><strong>Doubtful:</strong> Lisandro Martínez, Matheus Cunha and Matthijs de Ligt, all with knocks.</li>
+        <li>Mauricio Pochettino said the injured players are at different stages of recovery and will be checked day by day.</li>
+        <li>Former Arsenal player Ayden Heaven is available.</li>
+      </ul>
+
+      <h2>What to Watch</h2>
+      <p><strong>Arsenal without Saka.</strong> Saka is usually Arsenal's main threat on the right. Without him, more depends on Martin Ødegaard, who scored twice against Bournemouth, and on whoever plays wide.</p>
+      <p><strong>United's defence.</strong> With Yoro out and Martínez and De Ligt doubtful, United may have to use a new centre-back pairing against the league leaders.</p>
+
+      <h2>Our Read</h2>
+      <p>On paper this is one of the most one-sided games of the weekend. Arsenal are top and at home; United are in the relegation zone with several important players missing. But Arsenal's recent winless run shows that results have not always followed form on paper this season, and United have nothing to lose. A narrow Arsenal win looks most likely, but we would not rule out a close game.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What time is Arsenal vs Manchester United?</h3>
+      <p>Sunday 20 December 2026 at 16:30 GMT (4:30pm UK time) at the Emirates Stadium.</p>
+      <h3>Is Bukayo Saka playing for Arsenal?</h3>
+      <p>No. Saka is out with a thigh injury.</p>
+      <h3>Where are Arsenal and Manchester United in the table?</h3>
+      <p>Before this weekend, Arsenal were first with 34 points and United were 19th with 11 points.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>Arsenal (1st) host Manchester United (19th) at 16:30 GMT on Sunday.</li>
+        <li>City's Saturday win means Arsenal need to win to go six points clear again.</li>
+        <li>Saka is out for Arsenal; Zubimendi is a doubt.</li>
+        <li>United are without Šeško, Yoro, Baleba and Ugarte.</li>
+      </ul>
+      <p><em>Team news, kick-off time and the table are from the sources below and were correct on the morning of the match. Team news can change before kick-off. The "Our Read" section is opinion, not a prediction you should rely on.</em></p>
+    `,
+  },
+  {
     id: 'pl-2026-27-md16-saturday-roundup',
     slug: 'premier-league-saturday-roundup-gakpo-double-sinks-spurs-haaland-beats-hull-newcastle-hit-four-at-brentford',
     sources: [
