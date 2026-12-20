@@ -413,6 +413,162 @@ const RAW: RawArticle[] = [
       `,
   },
   {
+    id: 'pl-2026-27-festive-fixtures-guide',
+    slug: 'premier-league-christmas-fixtures-2026-every-game-from-boxing-day-to-7-january',
+    sources: [
+      {
+        publisher: 'Premier League',
+        title: 'SEVEN Boxing Day matches confirmed as festive fixtures are released',
+        url: 'https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released',
+        note: 'Official list of fixtures, kick-off times, broadcasters and the 60-hour rest rule',
+      },
+      {
+        publisher: 'Sky Sports',
+        title: 'Premier League Christmas Fixtures: Boxing Day and festive schedule announced as 29 matches shown live on Sky Sports',
+        url: 'https://www.skysports.com/football/news/13583921/premier-league-christmas-fixtures-boxing-day-and-festive-schedule-announced-as-29-matches-shown-live-on-sky-sports',
+        note: 'Number of games shown live on Sky Sports',
+      },
+      {
+        publisher: 'ESPN',
+        title: 'Premier League confirms return of traditional Boxing Day fixtures',
+        url: 'https://www.espn.com/soccer/story/_/id/49892988/premier-league-confirms-return-traditional-boxing-day-fixtures',
+        note: 'Boxing Day background',
+      },
+    ],
+    title: 'Premier League Christmas Fixtures 2026: Every Game From Boxing Day to 7 January',
+    category: 'football',
+    categoryLabel: 'Premier League',
+    authorId: 'elvis',
+    publishedAt: '2026-12-20T10:30:00Z',
+    tags: ['Football', 'Premier League', 'Boxing Day', 'Fixtures', 'Christmas', 'Arsenal', 'Liverpool', 'Manchester City'],
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/2a/Crowd_wembley_FAT_08.jpg',
+    imageAlt: 'Football fans fill a stadium',
+    imageCredit: 'Photo via Wikimedia Commons (public domain)',
+    summary:
+      'The Premier League plays four rounds in 13 days over Christmas: 40 games from Boxing Day on 26 December to 7 January. There are seven games on Boxing Day, none on Christmas Day, and every club gets at least 60 hours between matches. Here is the full list with UK kick-off times and TV channels.',
+    body: `
+      <p>The Premier League's busiest period of the season starts on Saturday 26 December. Rounds 17 to 20 are played between Boxing Day and Thursday 7 January, which means 40 games in 13 days. This guide lists every one of them, using the official list published by the Premier League.</p>
+      <p>All times are UK time (GMT). Games marked "no UK TV listed" had no broadcaster on the official list when it was published; that can change.</p>
+
+      <h2>The Key Facts</h2>
+      <ul>
+        <li><strong>Seven games on Boxing Day</strong>, Saturday 26 December.</li>
+        <li><strong>No games on Christmas Day</strong>, 28 December, 31 December or 4 January.</li>
+        <li><strong>At least 60 hours of rest</strong> for every club between games. The Premier League says this is a promise to clubs because the European and international calendar keeps getting bigger.</li>
+        <li><strong>29 games are live on Sky Sports</strong> and 2 on TNT Sports.</li>
+      </ul>
+
+      <h2>Round 17: Boxing Day and 27 December</h2>
+      <h3>Saturday 26 December</h3>
+      <ul>
+        <li>12:30 Aston Villa v Leeds (TNT Sports)</li>
+        <li>15:00 Everton v Sunderland (no UK TV listed)</li>
+        <li>15:00 Fulham v Brighton (no UK TV listed)</li>
+        <li>15:00 Ipswich v Brentford (no UK TV listed)</li>
+        <li>15:00 Tottenham v Bournemouth (no UK TV listed)</li>
+        <li>17:30 Hull v Liverpool (Sky Sports)</li>
+        <li>20:00 Newcastle v Manchester City (Sky Sports)</li>
+      </ul>
+      <h3>Sunday 27 December</h3>
+      <ul>
+        <li>14:00 Coventry v Chelsea (Sky Sports)</li>
+        <li>16:30 Manchester United v Nottingham Forest (Sky Sports)</li>
+        <li>19:00 Crystal Palace v Arsenal (Sky Sports)</li>
+      </ul>
+
+      <h2>Round 18: 29 and 30 December</h2>
+      <h3>Tuesday 29 December</h3>
+      <ul>
+        <li>19:30 Hull v Leeds (Sky Sports)</li>
+        <li>19:30 Tottenham v Brighton (Sky Sports)</li>
+        <li>20:15 Everton v Manchester City (Sky Sports)</li>
+      </ul>
+      <h3>Wednesday 30 December</h3>
+      <ul>
+        <li>19:30 Coventry v Brentford (Sky Sports)</li>
+        <li>19:30 Crystal Palace v Bournemouth (Sky Sports)</li>
+        <li>19:30 Fulham v Arsenal (Sky Sports)</li>
+        <li>19:30 Manchester United v Sunderland (Sky Sports)</li>
+        <li>19:30 Newcastle v Nottingham Forest (Sky Sports)</li>
+        <li>20:15 Aston Villa v Liverpool (Sky Sports)</li>
+        <li>20:15 Ipswich v Chelsea (Sky Sports)</li>
+      </ul>
+
+      <h2>Round 19: New Year</h2>
+      <h3>Friday 1 January</h3>
+      <ul>
+        <li>20:00 Leeds v Everton (Sky Sports)</li>
+      </ul>
+      <h3>Saturday 2 January</h3>
+      <ul>
+        <li>12:30 Brighton v Manchester United (TNT Sports)</li>
+        <li>15:00 Arsenal v Ipswich (no UK TV listed)</li>
+        <li>15:00 Brentford v Crystal Palace (no UK TV listed)</li>
+        <li>15:00 Liverpool v Coventry (no UK TV listed)</li>
+        <li>15:00 Nottingham Forest v Fulham (no UK TV listed)</li>
+        <li>15:00 Sunderland v Hull (no UK TV listed)</li>
+        <li>17:30 Bournemouth v Aston Villa (Sky Sports)</li>
+      </ul>
+      <h3>Sunday 3 January</h3>
+      <ul>
+        <li>14:00 Chelsea v Newcastle (Sky Sports)</li>
+        <li>16:30 Manchester City v Tottenham (Sky Sports)</li>
+      </ul>
+
+      <h2>Round 20: 5 to 7 January</h2>
+      <h3>Tuesday 5 January</h3>
+      <ul>
+        <li>19:30 Arsenal v Brentford (Sky Sports)</li>
+        <li>19:30 Brighton v Bournemouth (Sky Sports)</li>
+        <li>19:30 Everton v Aston Villa (Sky Sports)</li>
+        <li>19:30 Nottingham Forest v Hull (Sky Sports)</li>
+        <li>20:15 Sunderland v Liverpool (Sky Sports)</li>
+      </ul>
+      <h3>Wednesday 6 January</h3>
+      <ul>
+        <li>19:30 Crystal Palace v Chelsea (Sky Sports)</li>
+        <li>19:30 Fulham v Tottenham (Sky Sports)</li>
+        <li>19:30 Ipswich v Coventry (Sky Sports)</li>
+        <li>20:15 Leeds v Manchester City (Sky Sports)</li>
+      </ul>
+      <h3>Thursday 7 January</h3>
+      <ul>
+        <li>20:00 Manchester United v Newcastle (Sky Sports)</li>
+      </ul>
+
+      <h2>The Title Race Over Christmas</h2>
+      <p>Arsenal started this weekend top of the table, with Manchester City second. Their festive runs look like this:</p>
+      <ul>
+        <li><strong>Arsenal:</strong> Crystal Palace (away, 27 Dec), Fulham (away, 30 Dec), Ipswich (home, 2 Jan), Brentford (home, 5 Jan).</li>
+        <li><strong>Manchester City:</strong> Newcastle (away, 26 Dec), Everton (away, 29 Dec), Tottenham (home, 3 Jan), Leeds (away, 6 Jan).</li>
+        <li><strong>Liverpool:</strong> Hull (away, 26 Dec), Aston Villa (away, 30 Dec), Coventry (home, 2 Jan), Sunderland (away, 5 Jan).</li>
+      </ul>
+      <p>City play three of their four games away from home, including a Boxing Day night trip to Newcastle. Liverpool also have three away games. Arsenal have two away and two at home. Before all that, they host Manchester United on 20 December: read our <a href="/article/arsenal-vs-manchester-united-preview-leaders-host-pochettinos-struggling-side">preview of that game</a>.</p>
+
+      <h2>Our Read</h2>
+      <p>Christmas often changes the shape of the table, because squads with injuries have little time to recover. The 60-hour rule helps, but four games in 10 to 12 days is still hard. City's run, with three away games including Newcastle and Leeds, looks the toughest of the top three on paper.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How many Premier League games are on Boxing Day 2026?</h3>
+      <p>Seven, on Saturday 26 December.</p>
+      <h3>Is there Premier League football on Christmas Day?</h3>
+      <p>No. The first festive games are on Boxing Day.</p>
+      <h3>What is the 60-hour rule?</h3>
+      <p>Every club has at least 60 hours between two games over Christmas and New Year.</p>
+      <h3>Which game is on New Year's Day?</h3>
+      <p>Leeds v Everton at 20:00 on Friday 1 January is the only game that day.</p>
+
+      <h2>Key Takeaways</h2>
+      <ul>
+        <li>40 games in four rounds between 26 December and 7 January.</li>
+        <li>Seven games on Boxing Day; none on Christmas Day.</li>
+        <li>At least 60 hours of rest between games for every club.</li>
+        <li>Manchester City play three of their four festive games away.</li>
+      </ul>
+      <p><em>Fixtures, times and TV channels are from the official Premier League list, published on 19 October 2026. Kick-off times and TV picks can change, so check before you travel. The "Our Read" section is analysis.</em></p>
+    `,
+  },
+  {
     id: 'pl-2026-27-arsenal-v-man-utd-preview',
     slug: 'arsenal-vs-manchester-united-preview-leaders-host-pochettinos-struggling-side',
     sources: [
